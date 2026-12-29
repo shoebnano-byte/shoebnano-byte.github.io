@@ -455,33 +455,103 @@
       (typeof PUBLICATIONS !== "undefined" ? PUBLICATIONS : []);
     const scholarArticles = (scholarPubsDoc && Array.isArray(scholarPubsDoc.articles)) ? scholarPubsDoc.articles : [];
 
-    // Build lookup of live Scholar citation counts by normalized title
-    const citeByTitle = new Map();
-    const matchedKeys = new Set();
+    // Build unified publication list:
+    // 1. All verified CV publications (preserving verified metadata verbatim)
+    // 2. Newly synced Google Scholar journal publications not matched to CV (rendered identically in .plist)
+    const cleanVenueFallback = (rawPub) =>
+      String(rawPub || "")
+        .replace(/\s+\d+\s*(\([^)]*\))?\s*,.*$/, "")
+        .replace(/,\s*(?:\d+|e\d+).*$/, "")
+        .replace(/\s+(?:19|20)\d{2}\s*$/, "")
+        .replace(/[\s,.;-]+$/, "");
+
+    const isConferenceProc = (a) => /aip conference proceedings|conference proceedings/i.test(a.journal || a.publication || "");
+
+    const inferTopic = (title, journal) => {
+      const t = `${title || ""} ${journal || ""}`.toLowerCase();
+      if (/\breview\b|coordination chemistry reviews|advances in colloid|state-of-the-art|perspective/.test(t)) {
+        if (/\bpfas\b|\bpfoa\b|forever chemical/.test(t)) return "pfas";
+        if (/supercapacitor/.test(t)) return "supercap";
+        return "review";
+      }
+      if (/\bpfas\b|\bpfoa\b|perfluoro|forever chemical|electrochemical sens|detection of|imprinted.*sens|\bsensor\b/.test(t)) return "pfas";
+      if (/supercapacitor|capacitor|vartm|charge storage|zn2\+ storage|energy storage|batteries|nanogenerator/.test(t)) return "supercap";
+      if (/adsorption|remediation|wastewater|desulfurization|dye removal|water purification|waste[- ]to[- ](?:energy|wealth)|heavy metal|antimony|cadmium|nickel removal|lead removal|photocataly/.test(t)) return "remediation";
+      return "other";
+    };
+
+    const parseSortKey = (p) => {
+      const yr = Number(p.year) || 0;
+      let mo = 0;
+      if (p.date && /^\d{2}\/\d{4}$/.test(String(p.date))) {
+        mo = Number(String(p.date).split("/")[0]) || 0;
+      }
+      return { yr, mo, cites: Number(p.citations) || 0, title: String(p.title || "") };
+    };
+
+    const byVerifiedId = new Map();
+    const scholarByTitle = new Map();
     scholarArticles.forEach((a) => {
+      if (a.matched_verified_id) byVerifiedId.set(a.matched_verified_id, a);
       const k = normTitle(a.title);
-      if (k) citeByTitle.set(k, a);
+      if (k && !scholarByTitle.has(k)) scholarByTitle.set(k, a);
     });
 
-    // Attach citation counts to verified CV publications without overwriting verified fields
-    const enrichedPubs = verifiedPubs.map((p) => {
-      const k = normTitle(p.title);
-      const match = citeByTitle.get(k);
-      if (match) matchedKeys.add(k);
+    const mergedVerifiedIds = new Set();
+    const verifiedEnriched = verifiedPubs.map((p) => {
+      const match = (p.id && byVerifiedId.get(p.id)) || scholarByTitle.get(normTitle(p.title));
+      if (match && p.id) mergedVerifiedIds.add(p.id);
       return {
         ...p,
+        date_verified: Boolean(p.date && /^\d{2}\/\d{4}$/.test(String(p.date))),
         citations: match ? match.citations : p.citations ?? null,
-        scholar_link: match?.link || p.scholar_link || null
+        scholar_link: match?.link || p.scholar_link || null,
+        doi: p.doi || match?.doi || null,
+        auto_imported: false
       };
     });
 
-    // Identify newly detected Scholar papers not yet verified in CV DB
-    const unverifiedNew = scholarArticles.filter((a) => {
-      const k = normTitle(a.title);
-      return a.needs_verification && k && !matchedKeys.has(k);
+    // Auto-imported Google Scholar articles not matched to verified CV records (excluding AIP conference proceedings)
+    const maxVerifiedYear = Math.max(...verifiedEnriched.map((p) => Number(p.year) || 0), 2026);
+    const autoImported = scholarArticles
+      .filter((a) => a.needs_verification && !a.matched_verified_id && !isConferenceProc(a))
+      .map((a) => {
+        const journal = a.journal || cleanVenueFallback(a.publication);
+        const year = Number(a.year) || null;
+        const verifiedDate = a.date && /^\d{2}\/\d{4}$/.test(String(a.date)) ? String(a.date) : null;
+        const verifiedRole = a.authorship_verified && a.role ? a.role : "coauthor";
+        return {
+          id: a.citation_id || `gs-${normTitle(a.title).slice(0, 16)}`,
+          date: verifiedDate,
+          date_verified: Boolean(verifiedDate),
+          year,
+          title: a.title,
+          journal: journal || "Google Scholar Record",
+          authors: a.authors || "Mohd Shoeb et al.",
+          topic: a.topic || inferTopic(a.title, journal),
+          role: verifiedRole,
+          note: null,
+          featured: Boolean(year && year >= maxVerifiedYear),
+          sci_indexed: false,
+          doi: a.doi || null,
+          citations: typeof a.citations === "number" ? a.citations : null,
+          scholar_link: a.link || null,
+          authorship_verified: Boolean(a.authorship_verified),
+          auto_imported: true
+        };
+      });
+
+    // Unified list sorted in strict reverse chronological order (newest first)
+    const allPubs = [...verifiedEnriched, ...autoImported].sort((a, b) => {
+      const ka = parseSortKey(a);
+      const kb = parseSortKey(b);
+      if (kb.yr !== ka.yr) return kb.yr - ka.yr;
+      if (kb.mo !== ka.mo) return kb.mo - ka.mo;
+      if (kb.cites !== ka.cites) return kb.cites - ka.cites;
+      return ka.title.localeCompare(kb.title);
     });
 
-    // Manual classification metrics
+    // Manual classification metrics (kept strictly separate from Google Scholar total)
     const sciCount = classDoc?.sci_scie_indexed_publications ?? verifiedPubs.length;
     const q1Pct = classDoc?.q1_journal_percentage ?? 80;
     const sinceMar2023 = classDoc?.publications_since_march_2023 ?? 47;
@@ -514,7 +584,6 @@
       }
       setText("lastSyncKst", metricsDoc.last_successful_update_kst || "Recently updated");
 
-      // Check staleness (> 36 hours since last successful UTC update)
       let stale = false;
       if (metricsDoc.last_successful_update_utc) {
         const ageHours = (Date.now() - Date.parse(metricsDoc.last_successful_update_utc)) / 3600000;
@@ -552,35 +621,23 @@
       }
     }
 
-    // Render analytics charts
+    // Render analytics charts (verified CV charts remain strictly based on verifiedPubs)
     renderAnnualCitationsChart(metricsDoc?.annual_citations || []);
-    renderPublicationOutputChart(enrichedPubs);
+    renderPublicationOutputChart(verifiedEnriched);
     renderQuartilesChart(q1Pct);
-    renderAuthorshipChart(enrichedPubs);
+    renderAuthorshipChart(verifiedEnriched);
     renderHistoryChart(historyDoc?.snapshots || []);
 
-    // Render Newly Detected Google Scholar publications callout (if any)
-    const newBox = document.getElementById("newScholarPubs");
-    if (newBox && unverifiedNew.length > 0) {
-      newBox.hidden = false;
-      newBox.innerHTML = `
-        <h4>Newly Detected on Google Scholar (${unverifiedNew.length}) — Pending Verification</h4>
-        <ul>
-          ${unverifiedNew
-            .slice(0, 12)
-            .map(
-              (a) => `<li>
-                <strong>${escHtml(a.title)}</strong>${a.year ? ` (${a.year})` : ""}
-                ${a.publication ? ` · <em>${escHtml(a.publication)}</em>` : ""}
-                <span class="rtag" style="margin-left:6px;">Unverified DOI / Quartile / Role</span>
-              </li>`
-            )
-            .join("")}
-        </ul>
-      `;
+    // Dynamic header counts & year range for Publications section
+    const validYears = allPubs.map((p) => Number(p.year)).filter((y) => y > 1990);
+    if (validYears.length) {
+      const minY = Math.min(...validYears);
+      const maxY = Math.max(...validYears);
+      setText("pubYearRange", `${minY}–${maxY}`);
     }
+    setText("pubIntroCount", fmtNum(allPubs.length));
 
-    // Publications list with search & filters
+    // Publications list with search & filters (identical .plist component for CV & auto-imported papers)
     const pubList = document.getElementById("pubList");
     const pubCount = document.getElementById("pubCount");
     const pubSearch = document.getElementById("pubSearch");
@@ -593,8 +650,9 @@
     let showAll = false;
 
     if (pubList) {
-      if (pubYear && pubYear.options.length <= 1) {
-        const years = [...new Set(enrichedPubs.map((p) => p.year))].sort((a, b) => b - a);
+      if (pubYear) {
+        pubYear.innerHTML = `<option value="all">All years</option>`;
+        const years = [...new Set(validYears)].sort((a, b) => b - a);
         years.forEach((yr) => {
           const opt = document.createElement("option");
           opt.value = String(yr);
@@ -604,11 +662,14 @@
       }
 
       const formatAuthors = (raw) =>
-        escHtml(raw).replace(/\b(M\.?\s*Shoeb[#*]?|Mohd\s+Shoeb[#*]?)\b/g, "<strong>$1</strong>");
+        escHtml(raw).replace(
+          /\b(Mohd\.?\s+Shoeb[#*]?|M\.?\s+Shoeb[#*]?|Shoeb\.?\s+Mohd[#*]?)\b/gi,
+          "<strong>$1</strong>"
+        );
 
       const pubUrl = (p) =>
         p.doi
-          ? `https://doi.org/${encodeURIComponent(p.doi)}`
+          ? `https://doi.org/${encodeURI(p.doi)}`
           : p.scholar_link || `https://scholar.google.com/scholar?q=${encodeURIComponent(p.title)}`;
 
       const renderPubs = () => {
@@ -617,12 +678,12 @@
         const rl = pubRole?.value || "all";
         const hasFilter = q !== "" || yr !== "all" || rl !== "all" || activeTopic !== "all";
 
-        const filtered = enrichedPubs.filter((p) => {
+        const filtered = allPubs.filter((p) => {
           if (activeTopic !== "all" && p.topic !== activeTopic) return false;
           if (yr !== "all" && String(p.year) !== yr) return false;
           if (rl !== "all" && p.role !== rl) return false;
           if (q) {
-            const hay = `${p.title} ${p.journal} ${p.authors} ${p.date}`.toLowerCase();
+            const hay = `${p.title} ${p.journal} ${p.authors} ${p.date || ""} ${p.year || ""} ${p.topic || ""}`.toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -633,18 +694,23 @@
 
         pubList.innerHTML = listToShow
           .map((p) => {
-            const badge = p.note
-              ? `<span class="rtag">${escHtml(p.note)}</span>`
-              : p.role === "first"
-                ? `<span class="rtag">First Author</span>`
-                : "";
+            // Only display verified authorship badges (never guess corresponding / equal from Scholar alone)
+            let badge = "";
+            if (p.note) {
+              badge = `<span class="rtag">${escHtml(p.note)}</span>`;
+            } else if (p.role === "first" && (!p.auto_imported || p.authorship_verified)) {
+              badge = `<span class="rtag">First Author</span>`;
+            }
             const citeBadge =
               typeof p.citations === "number" && p.citations > 0
                 ? `<span class="pub-cite-pill">${p.citations} cited</span>`
                 : "";
+            const monthHtml = p.date_verified && p.date ? `<small>${escHtml(p.date)}</small>` : "";
+            const yearText = p.year ? String(p.year) : "—";
+
             return `
               <li>
-                <div class="yr">${p.year}<small>${escHtml(p.date)}</small></div>
+                <div class="yr">${yearText}${monthHtml}</div>
                 <div>
                   <div class="pub-title">
                     <a href="${pubUrl(p)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title)}</a>
@@ -668,8 +734,8 @@
         if (pubCount) {
           pubCount.textContent =
             showAll || hasFilter
-              ? `Showing ${listToShow.length} of ${enrichedPubs.length} verified publications`
-              : `Showing ${listToShow.length} selected highlights · ${enrichedPubs.length} SCI-indexed publications listed in full`;
+              ? `Showing ${listToShow.length} of ${allPubs.length} publications (${sciCount} SCI/SCIE-indexed verified)`
+              : `Showing ${listToShow.length} selected highlights · ${allPubs.length} total publications (${sciCount} SCI/SCIE-indexed verified)`;
         }
 
         if (showAllBtn) {
@@ -679,7 +745,7 @@
             showAllBtn.style.display = "inline-flex";
             showAllBtn.textContent = showAll
               ? "Show selected highlights only"
-              : `Show all ${enrichedPubs.length} publications (+${hiddenCount} more)`;
+              : `Show all ${allPubs.length} publications (+${hiddenCount} more)`;
           }
         }
       };
