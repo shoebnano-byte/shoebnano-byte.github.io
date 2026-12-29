@@ -1,22 +1,76 @@
 {
   "schema_version": 1,
   "author_id": "ikAR72IAAAAJ",
+  "author_name": "Mohd Shoeb",
   "profile_url": "https://scholar.google.co.in/citations?hl=en&user=ikAR72IAAAAJ",
-  "sync_status": "pending_first_sync",
-  "data_source": "cv_reference_pending_sync",
-  "last_successful_update_utc": null,
-  "last_successful_update_kst": null,
-  "last_attempt_utc": null,
-  "last_attempt_status": null,
+  "sync_status": "ok",
+  "data_source": "google_scholar_serpapi",
+  "last_successful_update_utc": "2026-12-29T09:36:44Z",
+  "last_successful_update_kst": "2026-12-29 18:36 KST",
+  "last_attempt_utc": "2026-12-29T09:36:44Z",
+  "last_attempt_status": "success",
   "metrics": {
-    "total_citations": null,
-    "h_index": null,
-    "i10_index": null,
-    "recent_period_label": null,
-    "recent_citations": null,
-    "recent_h_index": null,
-    "recent_i10_index": null,
-    "total_listed_publications": null
+    "total_citations": 3991,
+    "h_index": 36,
+    "i10_index": 82,
+    "recent_period_label": "since_2021",
+    "recent_citations": 3513,
+    "recent_h_index": 35,
+    "recent_i10_index": 82,
+    "total_listed_publications": 103
   },
-  "annual_citations": []
+  "annual_citations": [
+    {
+      "year": 2014,
+      "citations": 21
+    },
+    {
+      "year": 2015,
+      "citations": 31
+    },
+    {
+      "year": 2016,
+      "citations": 32
+    },
+    {
+      "year": 2017,
+      "citations": 56
+    },
+    {
+      "year": 2018,
+      "citations": 95
+    },
+    {
+      "year": 2019,
+      "citations": 90
+    },
+    {
+      "year": 2020,
+      "citations": 131
+    },
+    {
+      "year": 2021,
+      "citations": 224
+    },
+    {
+      "year": 2022,
+      "citations": 281
+    },
+    {
+      "year": 2023,
+      "citations": 418
+    },
+    {
+      "year": 2024,
+      "citations": 696
+    },
+    {
+      "year": 2025,
+      "citations": 970
+    },
+    {
+      "year": 2026,
+      "citations": 894
+    }
+  ]
 }
