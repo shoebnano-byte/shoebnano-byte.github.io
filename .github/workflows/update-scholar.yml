@@ -11,6 +11,11 @@ on:
         required: false
         type: boolean
         default: false
+      enrich_only:
+        description: 'Run Crossref/OpenAlex enrichment only (0 SerpApi credits)'
+        required: false
+        type: boolean
+        default: false
 
 concurrency:
   group: scholar-sync
@@ -48,7 +53,12 @@ jobs:
           echo "Secret WEBPAGE is accessible."
 
       - name: Synchronize Google Scholar data via SerpApi
-        run: python3 scripts/update_scholar.py
+        run: |
+          if [ "${{ github.event.inputs.enrich_only }}" = "true" ]; then
+            python3 scripts/update_scholar.py --enrich-only --enrich-limit 25
+          else
+            python3 scripts/update_scholar.py
+          fi
 
       - name: Validate generated JSON files
         run: |
