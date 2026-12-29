@@ -318,9 +318,17 @@
         return `<g>
           <title>${d.year}: ${d.count} papers (cumulative: ${d.cum})</title>
           <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="${color}"/>
-          <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.8">${d.count}</text>
           <text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.65">${String(d.year).slice(2)}</text>
         </g>`;
+      })
+      .join("");
+
+    const barLabels = series
+      .map((d, i) => {
+        const h = (d.count / maxAnnual) * innerH;
+        const x = padL + i * step + (step - barW) / 2;
+        const y = padT + innerH - h;
+        return `<text x="${(x + barW / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round" style="paint-order:stroke fill">${d.count}</text>`;
       })
       .join("");
 
@@ -343,7 +351,7 @@
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual and cumulative publication output">
       ${grid}${bars}
       <polyline points="${linePts}" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      ${dots}
+      ${dots}${barLabels}
     </svg>`;
   };
 
@@ -523,6 +531,10 @@
       const heroImpact = document.getElementById("heroImpact");
       if (heroImpact) {
         heroImpact.innerHTML = `${fmtNum(sciCount)} SCI-indexed papers · h-index: ${fmtNum(m.h_index)}<br>${fmtNum(m.total_citations)} citations · ${q1Pct}% in Q1 journals`;
+      }
+      const aboutMetrics = document.getElementById("aboutMetrics");
+      if (aboutMetrics) {
+        aboutMetrics.innerHTML = `h-index: <strong>${fmtNum(m.h_index)}</strong>; <strong>${fmtNum(m.total_citations)} citations</strong>; ${q1Pct}% in Q1 journals`;
       }
     } else {
       setText("mCitations", fallback.total_citations_display || "3,360+");
