@@ -8,7 +8,7 @@ A clean, responsive, single-page academic portfolio modeled closely on the visua
 - **Expandable research themes** with custom vector graphical abstracts and curated Q1 publications.
 - **All 82 SCI-indexed publications (2013–2026)** searchable and filterable by keyword, year, author role (First, Corresponding `*`, Equal `#`), and topic. Defaults to curated highlights with a one-click button to display all 82 papers.
 - **Publications-per-year chart** generated directly from the CV count (`assets/plate-publications.svg`).
-- **Complete CV sections**: About, Education, Fellowships & Guest Editor role, Academic Appointments, Teaching & Student Supervision, Research-to-Application mapping table, Instrument Skills, Peer Review service, and all 13 Conferences & Seminars.
+- **Complete CV sections**: About, Education, Fellowships & Guest Editor role, Academic Appointments, Teaching & Student Supervision, Research-to-Application mapping table, Instrument Skills, and Peer Review service.
 
 ## Easy Customization
 1. **Update your headshot**: Replace `assets/portrait.jpg` with a newer photo anytime.
