@@ -138,12 +138,24 @@
         ctx.lineWidth = 1.6;
         ctx.stroke();
 
-        // Moving sweep dot
-        const ang = tSec * (1.2 + norm * 2.2);
-        const dx = Math.cos(ang) * rx * 0.92;
-        const dy = Math.sin(ang) * ry * 0.85 - dx * (tilt / rx) * 0.32;
+        // Moving sweep dot sampled directly on the two cubic Bézier curves
+        const p0 = { x: cx - rx, y: cy + ry * 0.45 + tilt * 0.4 };
+        const p1 = { x: cx - rx * 0.5, y: cy - ry - tilt * 0.5 };
+        const p2 = { x: cx + rx * 0.4, y: cy - ry - tilt * 0.1 };
+        const p3 = { x: cx + rx, y: cy - ry * 0.4 - tilt * 0.3 };
+        const q1 = { x: cx + rx * 0.5, y: cy + ry + tilt * 0.5 };
+        const q2 = { x: cx - rx * 0.4, y: cy + ry + tilt * 0.1 };
+        const bez = (a, b, c, d, u) => {
+          const m = 1 - u;
+          return {
+            x: m * m * m * a.x + 3 * m * m * u * b.x + 3 * m * u * u * c.x + u * u * u * d.x,
+            y: m * m * m * a.y + 3 * m * m * u * b.y + 3 * m * u * u * c.y + u * u * u * d.y
+          };
+        };
+        const cycle = (tSec * (0.28 + norm * 0.42)) % 2;
+        const pt = cycle < 1 ? bez(p0, p1, p2, p3, cycle) : bez(p3, q1, q2, p0, cycle - 1);
         ctx.beginPath();
-        ctx.arc(cx + dx, cy + dy, 3.2, 0, Math.PI * 2);
+        ctx.arc(pt.x, pt.y, 3.2, 0, Math.PI * 2);
         ctx.fillStyle = "#ffffff";
         ctx.fill();
 
@@ -387,25 +399,35 @@
     });
   }
 
-  // 6. Active section highlight in sticky nav
+  // 6. Active section highlight in sticky nav (single active item, cleared at top)
   const navLinks = Array.from(document.querySelectorAll("header.nav nav a"));
   const sections = navLinks
-    .map((a) => document.querySelector(a.getAttribute("href")))
-    .filter(Boolean);
+    .map((a) => ({ link: a, el: document.querySelector(a.getAttribute("href")) }))
+    .filter((item) => item.el);
 
-  if ("IntersectionObserver" in window && sections.length) {
-    const obs = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            navLinks.forEach((a) => {
-              a.classList.toggle("active", a.getAttribute("href") === `#${entry.target.id}`);
-            });
+  if (sections.length) {
+    const updateActiveNav = () => {
+      const marker = window.scrollY + 140;
+      const firstTop = sections[0].el.offsetTop;
+      let activeId = null;
+
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
+        activeId = sections[sections.length - 1].el.id;
+      } else if (marker >= firstTop) {
+        for (const item of sections) {
+          if (item.el.offsetTop <= marker) {
+            activeId = item.el.id;
           }
-        });
-      },
-      { rootMargin: "-30% 0px -60% 0px" }
-    );
-    sections.forEach((s) => obs.observe(s));
+        }
+      }
+
+      navLinks.forEach((a) => {
+        a.classList.toggle("active", activeId !== null && a.getAttribute("href") === `#${activeId}`);
+      });
+    };
+
+    window.addEventListener("scroll", updateActiveNav, { passive: true });
+    window.addEventListener("resize", updateActiveNav, { passive: true });
+    updateActiveNav();
   }
 })();
