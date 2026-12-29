@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Mohd Shoeb — Nanomaterials &amp; Electrochemical Energy Storage</title>
+  <meta name="description" content="Academic portfolio of Dr. Mohd Shoeb, Assistant Professor in the School of Mechanical Engineering, Yeungnam University, South Korea. Research in structural supercapacitors, MXene/MOF nanocomposites, PFAS sensing, and environmental remediation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Mohd Shoeb</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills &amp; Service</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero (Dark-Field) -->
+    <section class="band hero">
+      <div class="wrap">
+        <div class="top">
+          <img class="portrait" src="assets/portrait.jpg" alt="Dr. Mohd Shoeb, Assistant Professor at Yeungnam University" width="220" height="220">
+          <div>
+            <h1>Mohd Shoeb, Ph.D.</h1>
+            <p class="jt">Assistant Professor · School of Mechanical Engineering, Yeungnam University</p>
+            <p class="tagline">From engineered nanostructures to energy &amp; sensing devices.</p>
+            <p class="lede">
+              I design functional nanocomposites—MXenes, metal chalcogenides, MOFs, and conducting polymer hybrids—for VARTM-fabricated structural supercapacitors, selective PFAS and heavy-metal electrochemical sensors, and closed-loop environmental remediation.
+            </p>
+            <div class="btns">
+              <a class="btn" href="mailto:mshoeb@yu.ac.kr">Email me</a>
+              <a class="btn ghost" href="https://scholar.google.co.in/citations?hl=en&amp;user=ikAR72IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a class="btn ghost" href="https://orcid.org/0000-0003-0582-7034" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a class="btn ghost" href="#publications">Publications</a>
+            </div>
+          </div>
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>Ph.D., Applied Chemistry</dt>
+            <dd>Aligarh Muslim University (2014–2019)<br>Thesis: Development &amp; Application of Graphene Based Nanocomposites</dd>
+          </div>
+          <div>
+            <dt>Academic Appointment</dt>
+            <dd>International Assistant Professor · Yeungnam University, South Korea (2023–present)</dd>
+          </div>
+          <div>
+            <dt>Publication Impact</dt>
+            <dd>82 SCI-indexed papers · h-index: 34<br>3,360+ citations · 80% in Q1 journals</dd>
+          </div>
+        </dl>
+
+        <div class="scope" aria-label="Interactive electrochemical charge-storage simulation">
+          <canvas id="field"></canvas>
+          <div class="scope-title">Supercapacitor Interface</div>
+          <div class="scope-note">Illustrative ion-transport simulation</div>
+          <div class="ctl">
+            <label for="scanRate">
+              Scan rate
+              <input type="range" id="scanRate" min="5" max="200" step="1" value="40">
+            </label>
+            <div class="ctl-readout">
+              <strong id="srVal">40 mV s⁻¹</strong>
+              <span id="bVal">b ≈ 0.70</span>
+              <span id="regime">Hybrid pseudocapacitive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="band" id="about">
+      <div class="wrap about">
+        <div>
+          <h2>About</h2>
+          <p>
+            I am an International Assistant Professor of Materials Science in the School of Mechanical Engineering at Yeungnam University, Gyeongsan-si, South Korea. My research connects nanomaterial synthesis with real device architectures across electrochemical energy storage, environmental sensing, and water remediation.
+          </p>
+          <p>
+            I have authored <strong>82 SCI-indexed publications</strong> (h-index: <strong>34</strong>; <strong>3,360+ citations</strong>; 80% in Q1 journals), including 50 papers since joining the faculty at Yeungnam University in 2023 in venues such as <em>Chemical Engineering Journal</em>, <em>Small</em>, <em>Journal of Materials Chemistry A</em>, <em>Coordination Chemistry Reviews</em>, and <em>Journal of Hazardous Materials</em>.
+          </p>
+          <p>
+            Alongside experimental work, I teach postgraduate courses in nanotechnology, supervise dissertation and diploma researchers, review actively for ACS, Wiley, Elsevier, and RSC journals, and serve as a Guest Editor for MDPI <em>Polymers</em>.
+          </p>
+          <p>
+            I am committed to applied, student-centered science education aligned with interdisciplinary engineering and chemistry programs.
+          </p>
+
+          <h3 class="subhead">Core expertise</h3>
+          <div class="chips">
+            <span>Structural supercapacitors</span>
+            <span>VARTM fabrication</span>
+            <span>MXene-based systems</span>
+            <span>Metal chalcogenides</span>
+            <span>MOF-derived architectures</span>
+            <span>PFAS electrochemical sensing</span>
+            <span>Heavy-metal remediation</span>
+            <span>ML-assisted materials design</span>
+            <span>Conducting polymer hybrids</span>
+            <span>Woven carbon fiber electrodes</span>
+          </div>
+
+          <div class="subhead">
+            <img src="assets/plate-publications.svg" alt="Bar chart of 82 SCI-indexed publications per year from 2013 to 2026" style="width:100%; border:1px solid var(--line); border-radius:8px; background:#fff;">
+          </div>
+        </div>
+
+        <div>
+          <h3>Education</h3>
+          <ul class="edu-list">
+            <li>
+              <div class="edu-badge">2014<br>– 2019</div>
+              <div>
+                <div class="edu-title">Doctor of Philosophy (Ph.D.)</div>
+                <div class="edu-meta">Department of Applied Chemistry, Aligarh Muslim University, India<br><em>Thesis: “Development and Application of Graphene Based Nanocomposites”</em></div>
+              </div>
+            </li>
+            <li>
+              <div class="edu-badge">2011<br>– 2013</div>
+              <div>
+                <div class="edu-title">M.Tech. Nanotechnology</div>
+                <div class="edu-meta">Department of Applied Physics, Aligarh Muslim University, India</div>
+              </div>
+            </li>
+            <li>
+              <div class="edu-badge">2009<br>– 2011</div>
+              <div>
+                <div class="edu-title">M.Sc. Industrial Chemistry</div>
+                <div class="edu-meta">Department of Chemistry, Aligarh Muslim University, India</div>
+              </div>
+            </li>
+            <li>
+              <div class="edu-badge">2005<br>– 2008</div>
+              <div>
+                <div class="edu-title">B.Sc. Industrial Chemistry</div>
+                <div class="edu-meta">Department of Chemistry, Aligarh Muslim University, India</div>
+              </div>
+            </li>
+          </ul>
+
+          <h3 class="subhead">Awards &amp; Fellowships</h3>
+          <ul class="aw">
+            <li>
+              <span class="yr">2016</span>
+              <span><strong>Senior Research Fellowship (SRF)</strong><br><span class="small">SRF-UGC, MANF, India</span></span>
+            </li>
+            <li>
+              <span class="yr">2014</span>
+              <span><strong>Junior Research Fellowship (JRF)</strong><br><span class="small">JRF-UGC, MANF, India</span></span>
+            </li>
+          </ul>
+
+          <h3 class="subhead">Editorial Role</h3>
+          <div class="editor-card">
+            <strong>Guest Editor · MDPI <em>Polymers</em></strong><br>
+            Special Issue: <em>“Advanced Polymeric Materials for Wastewater Treatment”</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research (Gray Panel Band with Expandable Accordions) -->
+    <section class="band panel-band" id="research">
+      <div class="wrap">
+        <div class="res-head">
+          <div>
+            <h2>Research</h2>
+            <p class="small" style="margin:0;">Four interconnected programs spanning electrode engineering, contaminant detection, and sustainable reuse. Select any theme to inspect key findings and representative papers.</p>
+          </div>
+          <button type="button" class="linkbtn" id="toggleProjects">Expand all themes</button>
+        </div>
+
+        <div class="pj-list">
+          <!-- Theme 1 -->
+          <details class="pj" open>
+            <summary>
+              <div class="sm">
+                <div class="cover">
+                  <img src="assets/cover-structural.svg" alt="Schematic of VARTM solid-state structural supercapacitor on woven carbon fiber">
+                  <div class="cover-foot">
+                    <em>Chem. Eng. J. · Small · JMCA</em>
+                    <span>2023–2025</span>
+                  </div>
+                </div>
+                <div class="sm-body">
+                  <div class="sm-sub">Theme 01 · Load-Bearing Energy Storage</div>
+                  <h3>VARTM-Fabricated Solid-State Structural Supercapacitors</h3>
+                  <p class="sm-teaser">Integrating MXene, metal chalcogenide, and ternary hydroxide nanocomposites onto woven carbon fiber via vacuum-assisted resin transfer molding.</p>
+                </div>
+                <span class="tog"></span>
+              </div>
+            </summary>
+            <div class="proj">
+              <div>
+                <p>Structural supercapacitors combine mechanical load-bearing woven carbon fiber substrates with solid-state electrochemical energy storage. Our work systematically optimizes interface engineering, mass loading, and resin/electrolyte transport across VARTM-fabricated devices.</p>
+                <ul>
+                  <li>Graphene-optimized Ni(OH)₂/V₃S₄ nanocomposites for enhanced charge transport via VARTM</li>
+                  <li>MXene-modified Co₃O₄–LaVO₄ and MXene–NiCo₃S₄ solid-state electrodes</li>
+                  <li>CNT-decorated SmVO₄–MoS₂ and Co–Bi–Sm ternary hydroxides on woven carbon fiber</li>
+                  <li>Perspective on interface engineering as a design paradigm in structural supercapacitors</li>
+                </ul>
+                <div class="nums">
+                  <div><strong>8+</strong><span>Core Q1 studies</span></div>
+                  <div><strong>2023–25</strong><span>Active program</span></div>
+                  <div><strong>VARTM</strong><span>Device platform</span></div>
+                </div>
+                <div class="why">
+                  <h4>Why it matters</h4>
+                  <p>Embedding solid-state energy storage directly inside structural composites reduces dead weight for next-generation aerospace, electric mobility, and portable structural electronics.</p>
+                </div>
+              </div>
+              <div class="proj-papers">
+                <div class="plate">
+                  <div class="plate-tag">10/2025 · Chemical Engineering Journal</div>
+                  <div class="plate-title">Effect of graphene optimization on Ni(OH)₂/V₃S₄ nanocomposites for enhanced charge transport and high-performance structural supercapacitors fabricated via VARTM using woven carbon fiber</div>
+                  <div class="plate-meta"><em>M. Shoeb</em>, F. Mashkoor, S. Zhu, H. Jeong, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">10/2025 · ACS Langmuir</div>
+                  <div class="plate-title">Beyond Materials: The Interface as a Design Paradigm in Structural Supercapacitors</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, B.-J. Kim, D. Kim, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">06/2025 · RSC Journal of Materials Chemistry A</div>
+                  <div class="plate-title">Effect of MXene on Co₃O₄–LaVO₄ nanocomposites for synergistic charge transport enhancement and high-performance VARTM assisted solid-state supercapacitor devices</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, S. Zhu, H. Jeong, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">11/2024 · Wiley Small</div>
+                  <div class="plate-title">Investigating the Effect of Carbon Nanotubes Decorated SmVO₄–MoS₂ Nanocomposite for Energy Storage Enhancement via VARTM-Fabricated Solid-State Structural Supercapacitors</div>
+                  <div class="plate-meta"><em>M. Shoeb</em>, F. Mashkoor, H. Jeong, M.N. Khan, C. Jeong</div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Theme 2 -->
+          <details class="pj">
+            <summary>
+              <div class="sm">
+                <div class="cover">
+                  <img src="assets/cover-sensing.svg" alt="Schematic of electrochemical PFAS and heavy metal sensing">
+                  <div class="cover-foot">
+                    <em>Coord. Chem. Rev. · J. Hazard. Mater.</em>
+                    <span>2023–2026</span>
+                  </div>
+                </div>
+                <div class="sm-body">
+                  <div class="sm-sub">Theme 02 · Environmental Diagnostics</div>
+                  <h3>Electrochemical Sensing of PFAS &amp; Heavy Metals</h3>
+                  <p class="sm-teaser">Selective, real-time detection and molecular recognition of perfluorooctanoic acid (PFOA “forever chemicals”), Cd(II), and gas-phase analytes.</p>
+                </div>
+                <span class="tog"></span>
+              </div>
+            </summary>
+            <div class="proj">
+              <div>
+                <p>Emerging contaminants such as PFAS resist natural degradation and demand sensitive, field-deployable monitoring tools. We engineer CNT-anchored metal oxides, chalcogenides, and coordination-engineered MOFs that unite selective binding with clear voltammetric readouts.</p>
+                <ul>
+                  <li>Coordination-engineered MOF architectures from molecular recognition to capture-to-destruction of PFAS</li>
+                  <li>Selective real-time PFOA detection using CNT-anchored SnO₂–WO₃, GdCoBi, and freestanding WS₂–MWCNT sensors</li>
+                  <li>Dual-function sensing and adsorption of Cd(II) using Ag₂WO₄, Gd₂O₃–MoS₂, RGO–SiO₂–Fe₂O₃, and W₂O₇/polyindole</li>
+                </ul>
+                <div class="nums">
+                  <div><strong>2026</strong><span>Latest CCR review</span></div>
+                  <div><strong>PFOA</strong><span>Primary target</span></div>
+                  <div><strong>Cd(II)</strong><span>Water monitoring</span></div>
+                </div>
+                <div class="why">
+                  <h4>Why it matters</h4>
+                  <p>Fast, low-cost electrochemical sensors bridge the gap between trace-level laboratory detection and scalable on-site water quality screening.</p>
+                </div>
+              </div>
+              <div class="proj-papers">
+                <div class="plate">
+                  <div class="plate-tag">01/2026 · Coordination Chemistry Reviews</div>
+                  <div class="plate-title">Coordination-engineered MOFs for PFAS “forever chemicals” remediation: From molecular recognition to capture-to-destruction architectures</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, R. Mashkoor, A. Kalam, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">06/2025 · Journal of Environmental Chemical Engineering</div>
+                  <div class="plate-title">Selective Electrochemical Detection of Perfluorooctanoic Acid (PFOA) using CNT-anchored SnO₂–WO₃ Nanocomposites based Sensor for Real Time Analysis</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, J. Yoon, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">12/2024 · Journal of Hazardous Materials</div>
+                  <div class="plate-title">CNT functionalized GdCoBi ternary metal oxide nanocomposite for electrochemical detection of perfluorooctanoic acid and energy storage applications</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, M.N. Khan, G. Choo, S.S. Baek, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">08/2023 · ACS Sustainable Chemistry &amp; Engineering</div>
+                  <div class="plate-title">Freestanding WS₂–MWCNT Nanocomposite for Electrochemical Detection of PFOA “A Forever Chemical” and Supercapacitor Applications</div>
+                  <div class="plate-meta">F. Mashkoor, R. Mashkoor, <em>M. Shoeb*</em>, A.H. Anwer, H. Jeong, C. Jeong</div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Theme 3 -->
+          <details class="pj">
+            <summary>
+              <div class="sm">
+                <div class="cover">
+                  <img src="assets/cover-mof.svg" alt="Schematic of CNT-interwoven MOF and chalcogenide charge storage mechanisms">
+                  <div class="cover-foot">
+                    <em>J. Alloys Compd. · J. Energy Storage</em>
+                    <span>2023–2026</span>
+                  </div>
+                </div>
+                <div class="sm-body">
+                  <div class="sm-sub">Theme 03 · Electrode Kinetics</div>
+                  <h3>Charge-Storage Mechanisms in MOF &amp; Chalcogenide Hybrids</h3>
+                  <p class="sm-teaser">Linking defect chemistry, oxygen vacancies, and CNT-interwoven MOF/selenide architectures to quantitative capacitive vs. diffusion kinetics.</p>
+                </div>
+                <span class="tog"></span>
+              </div>
+            </summary>
+            <div class="proj">
+              <div>
+                <p>High capacitance alone is not enough—understanding how electrons and ions move across heterointerfaces guides rational electrode design. We combine bio-inorganic hybrids, multi-metallic MOFs, and selenides with detailed electrochemical kinetics analysis.</p>
+                <ul>
+                  <li>Temperature-driven supercapacitor performance in CNT-interwoven MnᵧV₍₃₋ᵧ₎Se₄ nanostructures</li>
+                  <li>Bimetallic, tri-metallic, and dual-linker MOFs integrated with conductive CNT networks</li>
+                  <li>Bio-inorganic interface engineering (chitosan–Ag₂MoO₄–AgBr/RGO) and green-synthesized binder-free electrodes</li>
+                  <li>Defect-rich heterointerfaces with oxygen vacancies (Ag₂O–WO₂.₈–SnO₂/CNT, RGO@Cu–NiO)</li>
+                </ul>
+                <div class="nums">
+                  <div><strong>15+</strong><span>Mechanism papers</span></div>
+                  <div><strong>Symmetric</strong><span>&amp; asymmetric cells</span></div>
+                  <div><strong>Green</strong><span>Bio-mediated routes</span></div>
+                </div>
+                <div class="why">
+                  <h4>Why it matters</h4>
+                  <p>Decoupling surface-capacitive and diffusion-controlled contributions allows targeted control over both power density and cycle stability.</p>
+                </div>
+              </div>
+              <div class="proj-papers">
+                <div class="plate">
+                  <div class="plate-tag">01/2026 · International Journal of Biological Macromolecules</div>
+                  <div class="plate-title">Synergistic effect of bio-inorganic interface engineering and redox-active components in chitosan–Ag₂MoO₄–AgBr/RGO nanocomposite for high-performance supercapacitor devices</div>
+                  <div class="plate-meta"><em>M. Shoeb</em>, F. Mashkoor, S.M. Adnan, N.A. Siddiqui, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">12/2025 · Journal of Alloys and Compounds</div>
+                  <div class="plate-title">Temperature-driven electrochemical supercapacitor performance of CNT interwoven MnᵧV₍₃₋ᵧ₎Se₄ nanostructured for symmetric supercapacitor device and their charge storage mechanism</div>
+                  <div class="plate-meta"><em>M. Shoeb</em>, F. Mashkoor, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">08/2025 · Journal of Energy Storage</div>
+                  <div class="plate-title">Exploring the integration of CNT interwoven VY-MOF nanostructured for enhanced electrochemical performance supercapacitor device and their charge storage mechanism</div>
+                  <div class="plate-meta">M.N. Khan, <em>M. Shoeb#</em>, F. Mashkoor et al., C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">11/2024 · Energy &amp; Fuels</div>
+                  <div class="plate-title">Carbon Nanotubes Decorated Bimetallic Metal–Organic Framework Nanocomposite for High-Performance Symmetric Supercapacitor Device and Their Charge Storage Mechanism</div>
+                  <div class="plate-meta">M.N. Khan, F. Mashkoor, <em>M. Shoeb*</em>, S.S. Baek, C. Jeong</div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Theme 4 -->
+          <details class="pj">
+            <summary>
+              <div class="sm">
+                <div class="cover">
+                  <img src="assets/cover-waste.svg" alt="Closed-loop waste-to-energy adsorption and supercapacitor reuse schematic">
+                  <div class="cover-foot">
+                    <em>ACS Sustain. Chem. Eng. · Env. Res.</em>
+                    <span>2023–2025</span>
+                  </div>
+                </div>
+                <div class="sm-body">
+                  <div class="sm-sub">Theme 04 · Circular Materials &amp; ML</div>
+                  <h3>Waste-to-Energy Remediation &amp; ML-Assisted Optimization</h3>
+                  <p class="sm-teaser">Repurposing spent adsorbents from heavy-metal, dye, and fuel desulfurization workflows directly into supercapacitor electrodes to prevent secondary pollution.</p>
+                </div>
+                <span class="tog"></span>
+              </div>
+            </summary>
+            <div class="proj">
+              <div>
+                <p>Conventional water-treatment adsorbents create disposal challenges once saturated. Our closed-loop strategy couples targeted adsorption—guided by machine learning simulations—with post-adsorption reuse of the spent nanocomposite as an active supercapacitor electrode.</p>
+                <ul>
+                  <li>Antimony, nickel, cadmium, lead, dye, and sulfur removal with sequential energy-storage reuse</li>
+                  <li>Oxygen-deficient perovskites (LaNi₀.₅Co₀.₅O₃₋ᵧ/CNT) and MAX-supported WS₂/halloysite hybrids</li>
+                  <li>Machine learning simulation for interfacial behavior and adsorption/desulfurization optimization</li>
+                </ul>
+                <div class="nums">
+                  <div><strong>Zero-waste</strong><span>Reuse paradigm</span></div>
+                  <div><strong>ML-guided</strong><span>Design optimization</span></div>
+                  <div><strong>Sb · Ni · Pb</strong><span>Target pollutants</span></div>
+                </div>
+                <div class="why">
+                  <h4>Why it matters</h4>
+                  <p>Turning spent environmental adsorbents into functional energy-storage electrodes simultaneously reduces secondary waste and lowers electrode feedstock cost.</p>
+                </div>
+              </div>
+              <div class="proj-papers">
+                <div class="plate">
+                  <div class="plate-tag">11/2025 · Environmental Research</div>
+                  <div class="plate-title">Sustainable repurposing of CNT decorated oxygen-deficient perovskite LaNi₀.₅Co₀.₅O₃₋ᵧ for antimony removal and reuse of the spent adsorbent in high-performance supercapacitor devices</div>
+                  <div class="plate-meta"><em>M. Shoeb#</em>, F. Mashkoor, N. Alhokbany, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">10/2025 · Surfaces and Interfaces</div>
+                  <div class="plate-title">Molecular-level insight into CNT-decorated La₂Mo₄O₁₅ nanocomposites for antimony adsorption: Machine learning simulation, interfacial behavior, and recyclability in supercapacitor electrolytes</div>
+                  <div class="plate-meta">F. Mashkoor, <em>M. Shoeb#</em>, S.M. Adnan, J.A. Khan, M.A. Gondal, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">04/2024 · ACS Sustainable Chemistry &amp; Engineering</div>
+                  <div class="plate-title">Waste-to-Wealth Strategy: Ti₃AlC₂-MAX-Supported WS₂/Halloysite Nanocomposite for Removal of Nickel Ions with ML Simulation and Subsequent Application in Supercapacitors</div>
+                  <div class="plate-meta">F. Mashkoor, S.M. Adnan, <em>M. Shoeb*</em>, C. Jeong</div>
+                </div>
+                <div class="plate">
+                  <div class="plate-tag">02/2025 · Separation and Purification Technology</div>
+                  <div class="plate-title">Waste to energy strategy: Graphene-supported Au–Ag₂O polyindole nanocomposites for antimony adsorption and their sequential utilization in supercapacitors device</div>
+                  <div class="plate-meta"><em>M. Shoeb</em>, F. Mashkoor, M.N. Khan, B.J. Kim, C. Jeong</div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Teaching -->
+    <section class="band" id="experience">
+      <div class="wrap">
+        <h2>Academic Experience</h2>
+
+        <div class="role-block">
+          <div class="role-head">
+            <div class="role">International Assistant Professor</div>
+            <div class="when">03/2023 – present · Gyeongsan-si, South Korea</div>
+          </div>
+          <div class="org">School of Mechanical Engineering, Yeungnam University</div>
+          <ul>
+            <li>Leading independent research in electrochemical energy storage, structural supercapacitors, and PFAS sensing.</li>
+            <li>Authored/co-authored 50 publications listed since 2023 across Q1 journals including <em>Chemical Engineering Journal</em>, <em>Small</em>, <em>Journal of Materials Chemistry A</em>, <em>Coordination Chemistry Reviews</em>, and <em>Journal of Hazardous Materials</em>.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <div class="role-head">
+            <div class="role">Postdoctoral Fellow</div>
+            <div class="when">04/2022 – 02/2023 · Gyeongsan-si, South Korea</div>
+          </div>
+          <div class="org">School of Mechanical Engineering, Yeungnam University</div>
+          <ul>
+            <li>Developed MXene-based and metal chalcogenide nanocomposite electrodes for high-performance supercapacitor devices.</li>
+            <li>Contributed to VARTM-based structural supercapacitor fabrication using woven carbon fiber substrates.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <div class="role-head">
+            <div class="role">CSIR-RA (Research Associate)</div>
+            <div class="when">03/2021 – 04/2022 · Aligarh, India</div>
+          </div>
+          <div class="org">Department of Applied Chemistry, Aligarh Muslim University</div>
+          <ul>
+            <li>Project: <em>Development of Novel Two-Dimensional Nanomaterial Based Nanocomposite for Advancement in Energy Storage Devices</em>.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <div class="role-head">
+            <div class="role">Guest Faculty</div>
+            <div class="when">09/2019 – 04/2021 · Aligarh, India</div>
+          </div>
+          <div class="org">Interdisciplinary Nanotechnology Centre (INC), Aligarh Muslim University</div>
+          <ul>
+            <li>Delivered postgraduate lectures and supervised M.Tech. dissertation and diploma research in nanotechnology.</li>
+          </ul>
+        </div>
+
+        <div class="pg">
+          <div>
+            <h3>Teaching &amp; Supervision</h3>
+            <p class="small">Postgraduate courses taught (M.Tech. I &amp; III semester, INC, AMU):</p>
+            <ul class="course-list">
+              <li><strong>Carbon Nanotubes and Its Functionalization</strong> (NTE-7200)</li>
+              <li><strong>Graphene and Its Application</strong> (INC 727)</li>
+              <li><strong>Synthesis and Characterization of Nanomaterials</strong> (NTC-6140)</li>
+            </ul>
+
+            <h3 style="margin-top: 22px;">Student Supervision</h3>
+            <ul class="course-list">
+              <li><strong>Faizul Qamar</strong> — M.Tech. in Nanotechnology (2018–2020)<br><span class="small">Dissertation: <em>Graphene Based Nanomaterials: Synthesis, Properties and Optical, Optoelectronics Energy Related Applications</em></span></li>
+              <li><strong>Azam Raza</strong> — Advanced PG Diploma in Nanotechnology (2019–2020)<br><span class="small">Project: <em>Green Synthesis of Mono, Bi and Tri-Metallic Nanoparticles: A Review</em> (subsequently co-authored 3 peer-reviewed publications)</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>How my materials map to applications</h3>
+            <table class="map">
+              <thead>
+                <tr>
+                  <th>Platform / Chemistry</th>
+                  <th>Device &amp; Environmental Impact</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>MXene, V₃S₄ &amp; SmVO₄ on woven carbon fiber</td>
+                  <td>VARTM-fabricated solid-state structural supercapacitors for load-bearing energy storage</td>
+                </tr>
+                <tr>
+                  <td>Coordination-engineered MOFs &amp; CNT-oxides</td>
+                  <td>Selective electrochemical sensing and capture-to-destruction of PFAS (PFOA) &amp; Cd(II)</td>
+                </tr>
+                <tr>
+                  <td>CNT-interwoven bimetallic/trimetallic MOFs &amp; selenides</td>
+                  <td>High-performance symmetric and asymmetric supercapacitors with controlled redox kinetics</td>
+                </tr>
+                <tr>
+                  <td>Perovskite, MAX &amp; bio-polymer adsorbents</td>
+                  <td>ML-assisted wastewater remediation with direct reuse of spent adsorbents as electrodes</td>
+                </tr>
+                <tr>
+                  <td>Green-synthesized graphene &amp; oxide coatings</td>
+                  <td>Anti-corrosion protection, photocatalysis, and antimicrobial/bio-interface applications</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications (Gray Panel Band) -->
+    <section class="band panel-band" id="publications">
+      <div class="wrap">
+        <div class="phead">
+          <h2>Publications</h2>
+          <div class="phead-links">
+            <a class="sch" href="https://scholar.google.co.in/citations?hl=en&amp;user=ikAR72IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a class="sch" href="https://www.scopus.com/authid/detail.uri?authorId=36823370400" target="_blank" rel="noopener noreferrer">Scopus · 36823370400</a>
+          </div>
+        </div>
+
+        <p class="small">Search and filter all 82 SCI-indexed publications from the CV (2013–2026). Legend: <strong>*</strong> Corresponding author · <strong>#</strong> Equal contribution.</p>
+
+        <div class="pub-controls">
+          <input class="pub-search" id="pubSearch" type="search" placeholder="Search title, journal, author, or material (e.g. MXene, PFOA, MOF)…">
+          <select class="pub-select" id="pubYear" aria-label="Filter by year">
+            <option value="all">All years</option>
+          </select>
+          <select class="pub-select" id="pubRole" aria-label="Filter by author role">
+            <option value="all">All roles</option>
+            <option value="first">First author</option>
+            <option value="corresponding">Corresponding (*)</option>
+            <option value="equal">Equal contribution (#)</option>
+          </select>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Filter by research topic">
+          <button type="button" class="fpill active" data-topic="all">All topics</button>
+          <button type="button" class="fpill" data-topic="supercap">Supercapacitors</button>
+          <button type="button" class="fpill" data-topic="pfas">PFAS &amp; Sensing</button>
+          <button type="button" class="fpill" data-topic="remediation">Remediation &amp; Waste-to-Energy</button>
+          <button type="button" class="fpill" data-topic="review">Reviews</button>
+          <button type="button" class="fpill" data-topic="other">Catalysis, Corrosion &amp; Bio</button>
+        </div>
+
+        <div class="pub-summary">
+          <span id="pubCount">Loading publications…</span>
+        </div>
+
+        <ol class="plist" id="pubList"></ol>
+
+        <div class="pub-more">
+          <button type="button" class="sch" id="showAllPubs">Show all 82 publications</button>
+          <span class="small">Paper titles link directly to Google Scholar lookup.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Peer Review Service -->
+    <section class="band" id="skills">
+      <div class="wrap">
+        <h2>Skills &amp; Service</h2>
+
+        <div class="sk">
+          <div>
+            <h3>Electrochemistry</h3>
+            <ul class="sk-list">
+              <li class="sk-item"><span>Metrohm Autolab / CorrTest Workstation</span><span class="dots" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+              <li class="sk-item"><span>Supercapacitor Device Fabrication</span><span class="dots" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+              <li class="sk-item"><span>Electrochemical Sensing (PFAS, Ions)</span><span class="dots" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Spectroscopy &amp; Structure</h3>
+            <ul class="sk-list">
+              <li class="sk-item"><span>UV–Vis Spectroscopy</span><span class="dots" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+              <li class="sk-item"><span>XRD &amp; XPS</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+              <li class="sk-item"><span>FTIR &amp; Raman Spectroscopy</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Microscopy &amp; Synthesis</h3>
+            <ul class="sk-list">
+              <li class="sk-item"><span>FE-SEM &amp; HR-TEM</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+              <li class="sk-item"><span>Carbolite / MTI Korea Tube Furnace</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+              <li class="sk-item"><span>Anton-Paar Monowave 300/5000 Reactor</span><span class="dots" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Teaching &amp; Languages</h3>
+            <ul class="sk-list">
+              <li class="sk-item"><span>Lecture Delivery &amp; Lab Instruction</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+              <li class="sk-item"><span>Curriculum Development &amp; Assessment</span><span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+              <li class="sk-item"><span>Languages</span><span class="small" style="font-weight:600; color:var(--ink);">English · Hindi</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="two">
+          <div>
+            <h3>Peer Review Experience</h3>
+            <div class="rev-group">
+              <strong>American Chemical Society (ACS)</strong>
+              ACS Applied Nano Materials; ACS Applied Materials &amp; Interfaces; ACS Applied Electronic Materials; ACS Applied Energy Materials; ACS Omega; Langmuir; Energy &amp; Fuels
+            </div>
+            <div class="rev-group">
+              <strong>Royal Society of Chemistry (RSC)</strong>
+              Journal of Materials Chemistry; Journal of Materials Chemistry A; Journal of Materials Chemistry C; Physical Chemistry Chemical Physics
+            </div>
+            <div class="rev-group">
+              <strong>Elsevier</strong>
+              Journal of Alloys and Compounds Communications; Journal of Energy Storage; Journal of Environmental Chemical Engineering; Journal of Molecular Structure; Chemical Engineering Journal; Ceramics International; International Journal of Biological Macromolecules; Materials Chemistry and Physics; Materials Today Sustainability; Microchemical Journal; South African Journal of Chemical Engineering; Agriculture
+            </div>
+          </div>
+
+          <div>
+            <h3>Wiley &amp; Other Journals</h3>
+            <div class="rev-group">
+              <strong>Wiley</strong>
+              Advanced Composite Materials; Advanced Energy Materials; Advanced Engineering Materials; Advanced Functional Materials; Advanced Materials Interfaces; Batteries &amp; Supercaps; ChemSusChem; Energy &amp; Environment; Energy Technology; Small; Journal of Polymer Science; Journal of Polymer Science, Part A: Polymer Chemistry; Journal of the American Ceramic Society; Journal of the Chinese Chemical Society; Industrial &amp; Engineering Chemistry Research; Applied Organometallic Chemistry
+            </div>
+            <div class="rev-group">
+              <strong>Others</strong>
+              Materials; Materials Research Express; Journal of Taibah University for Science; Nanomaterials; Nanotechnology; Molecules; Plants; PLOS ONE; Waste and Biomass Valorization; Scientific Reports; Energy Sources, Part A; Environmental Science and Pollution Research International
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conferences & References (Gray Panel Band) -->
+    <section class="band panel-band" id="conferences">
+      <div class="wrap">
+        <div class="res-head" style="margin-bottom: 8px;">
+          <div>
+            <h2>Conferences &amp; Seminars</h2>
+            <p class="small" style="margin:0;">Selected international and national presentations across South Korea, USA, and India (2012–2024).</p>
+          </div>
+          <button type="button" class="linkbtn" id="toggleConfs">Show all 13 conferences &amp; seminars</button>
+        </div>
+
+        <div class="conf-grid" id="confGrid"></div>
+
+        <div class="section-divider">
+          <h3>Academic References</h3>
+          <div class="ref-grid">
+            <div class="ref-card">
+              <h4>Prof. Changyoon Jeong</h4>
+              <p>School of Mechanical Engineering<br>Yeungnam University, South Korea</p>
+              <a href="mailto:yoonni22@yu.ac.kr">yoonni22@yu.ac.kr</a>
+              <a href="tel:+82538102442">+82-53-810-2442</a>
+            </div>
+            <div class="ref-card">
+              <h4>Prof. Mohammad Mobin</h4>
+              <p>Department of Applied Chemistry<br>Aligarh Muslim University, India</p>
+              <a href="mailto:drmmobin@hotmail.com">drmmobin@hotmail.com</a>
+              <a href="tel:+919411491161">+91-9411491161</a>
+            </div>
+            <div class="ref-card">
+              <h4>Prof. Absar Ahmad</h4>
+              <p>Interdisciplinary Nanotechnology Centre (INC)<br>Aligarh Muslim University, India</p>
+              <a href="mailto:aahmad786in@gmail.com">aahmad786in@gmail.com</a>
+              <a href="tel:+919823064820">+91-9823064820</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer (Dark-Field) -->
+  <footer class="band foot" id="contact">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h2>Let’s collaborate</h2>
+          <p>
+            Open to research collaborations, invited talks, postgraduate supervision, and interdisciplinary projects in structural energy storage, MXene/MOF nanocomposites, PFAS sensing, and sustainable water remediation.
+          </p>
+        </div>
+        <div>
+          <div class="foot-links">
+            <div>
+              <a href="mailto:mshoeb@yu.ac.kr">mshoeb@yu.ac.kr</a>
+              <button type="button" class="copy-btn" id="copyEmail">Copy</button>
+            </div>
+            <a href="tel:+821021187308">+82-10-2118-7308</a>
+            <a href="https://scholar.google.co.in/citations?hl=en&amp;user=ikAR72IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="https://orcid.org/0000-0003-0582-7034" target="_blank" rel="noopener noreferrer">ORCID: 0000-0003-0582-7034</a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=36823370400" target="_blank" rel="noopener noreferrer">Scopus ID: 36823370400</a>
+            <a href="https://github.com/shoebnano-byte" target="_blank" rel="noopener noreferrer">GitHub: shoebnano-byte</a>
+          </div>
+          <div class="foot-affil">
+            Assistant Professor · School of Mechanical Engineering<br>
+            Yeungnam University, Gyeongsan-si, South Korea
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 Dr. Mohd Shoeb. Static HTML/CSS/JS site designed for GitHub Pages.
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/publications.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
