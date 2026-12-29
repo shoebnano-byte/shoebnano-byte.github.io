@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Daily historical snapshots appended automatically after successful Google Scholar synchronizations. No historical values are fabricated.",
+  "snapshots": []
+}

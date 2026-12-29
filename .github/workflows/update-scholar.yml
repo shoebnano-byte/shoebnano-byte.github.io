@@ -1,0 +1,95 @@
+name: Update Google Scholar Metrics
+
+on:
+  schedule:
+    # Runs once every 24 hours at ~03:17 AM Korea Standard Time (18:17 UTC)
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+    inputs:
+      full_sync:
+        description: 'Run full paginated publication sync'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: scholar-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  sync-scholar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SERPAPI_API_KEY: ${{ secrets.WEBPAGE }}
+      FULL_SYNC: ${{ github.event.inputs.full_sync || 'false' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify WEBPAGE secret is configured (without exposing value)
+        run: |
+          if [ -z "${SERPAPI_API_KEY}" ]; then
+            echo "::error::Repository secret WEBPAGE is not accessible in this workflow run."
+            exit 1
+          fi
+          echo "Secret WEBPAGE is accessible."
+
+      - name: Synchronize Google Scholar data via SerpApi
+        run: python3 scripts/update_scholar.py
+
+      - name: Validate generated JSON files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          for name in [
+              "data/scholar_metrics.json",
+              "data/scholar_publications.json",
+              "data/publications.json",
+              "data/publication_classification.json",
+              "data/citation_history.json",
+              "data/api_usage.json",
+          ]:
+              data = json.loads(pathlib.Path(name).read_text(encoding="utf-8"))
+              assert isinstance(data, dict), f"{name} must be a JSON object"
+          metrics = json.loads(pathlib.Path("data/scholar_metrics.json").read_text(encoding="utf-8"))
+          assert metrics["metrics"]["total_citations"] is not None, "total_citations missing"
+          assert metrics["metrics"]["h_index"] is not None, "h_index missing"
+          assert metrics["metrics"]["i10_index"] is not None, "i10_index missing"
+          print("All JSON files validated cleanly.")
+          PY
+
+      - name: Commit and push updated data files if changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scholar_metrics.json data/scholar_publications.json data/citation_history.json data/api_usage.json
+          if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(scholar): sync Google Scholar metrics [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger GitHub Pages rebuild (main branch only)
+        if: github.ref == 'refs/heads/main' && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" \
+            --jq '{status, url}'

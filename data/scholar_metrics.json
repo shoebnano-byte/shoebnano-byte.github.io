@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "author_id": "ikAR72IAAAAJ",
+  "profile_url": "https://scholar.google.co.in/citations?hl=en&user=ikAR72IAAAAJ",
+  "sync_status": "pending_first_sync",
+  "data_source": "cv_reference_pending_sync",
+  "last_successful_update_utc": null,
+  "last_successful_update_kst": null,
+  "last_attempt_utc": null,
+  "last_attempt_status": null,
+  "metrics": {
+    "total_citations": null,
+    "h_index": null,
+    "i10_index": null,
+    "recent_period_label": null,
+    "recent_citations": null,
+    "recent_h_index": null,
+    "recent_i10_index": null,
+    "total_listed_publications": null
+  },
+  "annual_citations": []
+}
