@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "service": "SerpApi (Free Plan)",
+  "free_plan_monthly_allowance": 250,
+  "monthly_budget_limit": 200,
+  "month": "2026-12",
+  "requests_used": 0,
+  "last_run_kst": null,
+  "last_run_requests": 0,
+  "last_run_status": "not_run_yet",
+  "last_error_summary": null
+}
