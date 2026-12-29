@@ -1136,6 +1136,26 @@ details.pj[open] > summary .tog {
   font-size: 15px;
 }
 
+.editor-links {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+.editor-links a {
+  text-decoration: none;
+  color: var(--ink);
+  transition: color 0.15s ease;
+}
+
+.editor-links a:hover,
+.editor-links a:focus-visible {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Conferences & References Band */
 .conf-grid {
   display: grid;
