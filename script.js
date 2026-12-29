@@ -14,7 +14,6 @@
     let userTouched = false;
     let autoPhase = 0;
 
-    // Generate electrolyte ions (cations in Congo-red glow, anions in subtle blue)
     const COUNT = 72;
     const ions = Array.from({ length: COUNT }, (_, i) => {
       const isCation = i < COUNT * 0.62;
@@ -40,18 +39,13 @@
     };
 
     const updateReadout = (v) => {
-      // Illustrative kinetic scaling: low scan rate -> diffusion-like (b ~ 0.55), high -> capacitive (b ~ 0.94)
       const t = (v - 5) / 195;
       const b = (0.55 + 0.39 * Math.pow(t, 0.72)).toFixed(2);
       srVal.textContent = `${Math.round(v)} mV s⁻¹`;
       bVal.textContent = `b ≈ ${b}`;
-      if (t < 0.3) {
-        regime.textContent = "Diffusion / intercalation";
-      } else if (t < 0.65) {
-        regime.textContent = "Hybrid pseudocapacitive";
-      } else {
-        regime.textContent = "Surface-capacitive dominated";
-      }
+      if (t < 0.3) regime.textContent = "Diffusion / intercalation";
+      else if (t < 0.65) regime.textContent = "Hybrid pseudocapacitive";
+      else regime.textContent = "Surface-capacitive dominated";
     };
 
     slider.addEventListener("input", () => {
@@ -69,10 +63,9 @@
         updateReadout(scanRate);
       }
 
-      const norm = (scanRate - 5) / 195; // 0 = slow/intercalation, 1 = fast/surface
+      const norm = (scanRate - 5) / 195;
       ctx.clearRect(0, 0, width, height);
 
-      // Subtle background gradient
       const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
       bgGrad.addColorStop(0, "#0b0f16");
       bgGrad.addColorStop(0.5, "#05070a");
@@ -80,10 +73,8 @@
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, width, height);
 
-      // Top & bottom layered MXene / woven carbon-fiber nanosheets
       const drawLayers = (isTop) => {
-        const count = 3;
-        for (let k = 0; k < count; k++) {
+        for (let k = 0; k < 3; k++) {
           const baseY = isTop ? 24 + k * 14 : height - 76 - k * 14;
           ctx.beginPath();
           for (let x = 0; x <= width; x += 28) {
@@ -94,14 +85,13 @@
           ctx.strokeStyle = isTop
             ? `rgba(125, 156, 255, ${0.14 + k * 0.08})`
             : `rgba(255, 92, 114, ${0.14 + k * 0.1})`;
-          ctx.lineWidth = k === count - 1 ? 2.2 : 1.4;
+          ctx.lineWidth = k === 2 ? 2.2 : 1.4;
           ctx.stroke();
         }
       };
       drawLayers(true);
       drawLayers(false);
 
-      // Subtle mini CV-curve overlay on right side (illustrative)
       const plotW = Math.min(210, width * 0.25);
       const plotH = Math.min(92, height * 0.32);
       if (width > 560) {
@@ -112,25 +102,23 @@
         ctx.lineWidth = 1;
         ctx.strokeRect(px, py, plotW, plotH);
 
-        // Idealized CV envelope transitions from tilted diffusion peak to quasi-rectangular EDLC
         const cx = px + plotW * 0.5;
         const cy = py + plotH * 0.5;
         const rx = plotW * 0.42;
         const ry = plotH * (0.28 + 0.14 * norm);
         const tilt = (1 - norm) * 16;
 
+        const p0 = { x: cx - rx, y: cy + ry * 0.45 + tilt * 0.4 };
+        const p1 = { x: cx - rx * 0.5, y: cy - ry - tilt * 0.5 };
+        const p2 = { x: cx + rx * 0.4, y: cy - ry - tilt * 0.1 };
+        const p3 = { x: cx + rx, y: cy - ry * 0.4 - tilt * 0.3 };
+        const q1 = { x: cx + rx * 0.5, y: cy + ry + tilt * 0.5 };
+        const q2 = { x: cx - rx * 0.4, y: cy + ry + tilt * 0.1 };
+
         ctx.beginPath();
-        ctx.moveTo(cx - rx, cy + ry * 0.45 + tilt * 0.4);
-        ctx.bezierCurveTo(
-          cx - rx * 0.5, cy - ry - tilt * 0.5,
-          cx + rx * 0.4, cy - ry - tilt * 0.1,
-          cx + rx, cy - ry * 0.4 - tilt * 0.3
-        );
-        ctx.bezierCurveTo(
-          cx + rx * 0.5, cy + ry + tilt * 0.5,
-          cx - rx * 0.4, cy + ry + tilt * 0.1,
-          cx - rx, cy + ry * 0.45 + tilt * 0.4
-        );
+        ctx.moveTo(p0.x, p0.y);
+        ctx.bezierCurveTo(p1.x, p1.y, p2.x, p2.y, p3.x, p3.y);
+        ctx.bezierCurveTo(q1.x, q1.y, q2.x, q2.y, p0.x, p0.y);
         ctx.closePath();
         ctx.fillStyle = "rgba(200, 31, 55, 0.16)";
         ctx.fill();
@@ -138,13 +126,6 @@
         ctx.lineWidth = 1.6;
         ctx.stroke();
 
-        // Moving sweep dot sampled directly on the two cubic Bézier curves
-        const p0 = { x: cx - rx, y: cy + ry * 0.45 + tilt * 0.4 };
-        const p1 = { x: cx - rx * 0.5, y: cy - ry - tilt * 0.5 };
-        const p2 = { x: cx + rx * 0.4, y: cy - ry - tilt * 0.1 };
-        const p3 = { x: cx + rx, y: cy - ry * 0.4 - tilt * 0.3 };
-        const q1 = { x: cx + rx * 0.5, y: cy + ry + tilt * 0.5 };
-        const q2 = { x: cx - rx * 0.4, y: cy + ry + tilt * 0.1 };
         const bez = (a, b, c, d, u) => {
           const m = 1 - u;
           return {
@@ -165,7 +146,6 @@
         ctx.restore();
       }
 
-      // Draw faint field lines between nearby opposite ions
       const maxX = width > 560 ? width - plotW - 44 : width;
       for (const ion of ions) {
         if (!prefersReduced) {
@@ -186,7 +166,6 @@
         const x = ion.x * maxX + 10;
         const y = ion.y * height;
 
-        // Glow halo
         const grad = ctx.createRadialGradient(x, y, 0, x, y, ion.r * 4.2);
         if (ion.isCation) {
           grad.addColorStop(0, "rgba(255, 131, 148, 0.95)");
@@ -202,16 +181,13 @@
         ctx.arc(x, y, ion.r * 4.2, 0, Math.PI * 2);
         ctx.fill();
 
-        // Core particle
         ctx.fillStyle = ion.isCation ? "#ffe0e4" : "#dce6ff";
         ctx.beginPath();
         ctx.arc(x, y, ion.r * 0.65, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      if (!prefersReduced) {
-        requestAnimationFrame(drawFrame);
-      }
+      if (!prefersReduced) requestAnimationFrame(drawFrame);
     };
 
     resize();
@@ -236,156 +212,490 @@
     projects.forEach((d) => d.addEventListener("toggle", syncLabel));
   }
 
-  // 3. Publications rendering, search, filters, and show-all toggle
-  const pubList = document.getElementById("pubList");
-  const pubCount = document.getElementById("pubCount");
-  const pubSearch = document.getElementById("pubSearch");
-  const pubYear = document.getElementById("pubYear");
-  const pubRole = document.getElementById("pubRole");
-  const showAllBtn = document.getElementById("showAllPubs");
-  const pillButtons = Array.from(document.querySelectorAll(".fpill"));
+  // Helpers
+  const normTitle = (t) => (t || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const escHtml = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  const fmtNum = (n) => (typeof n === "number" && Number.isFinite(n) ? n.toLocaleString("en-US") : "—");
+  const setText = (id, val) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = val;
+  };
 
-  let activeTopic = "all";
-  let showAll = false;
+  const fetchJsonSafe = async (path) => {
+    try {
+      const res = await fetch(`${path}?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+      if (!res.ok) return null;
+      return await res.json();
+    } catch {
+      return null;
+    }
+  };
 
-  if (pubList && typeof PUBLICATIONS !== "undefined") {
-    // Populate year dropdown dynamically
-    const years = [...new Set(PUBLICATIONS.map((p) => p.year))].sort((a, b) => b - a);
-    years.forEach((yr) => {
-      const opt = document.createElement("option");
-      opt.value = String(yr);
-      opt.textContent = String(yr);
-      pubYear.appendChild(opt);
+  // SVG Chart Builders
+  const renderAnnualCitationsChart = (annual) => {
+    const box = document.getElementById("chartAnnualCitations");
+    if (!box) return;
+    if (!Array.isArray(annual) || annual.length === 0) {
+      box.innerHTML = `<div class="chart-empty">Annual citation counts appear automatically after the first Google Scholar sync.</div>`;
+      return;
+    }
+    const W = 520, H = 200, padL = 42, padR = 14, padT = 18, padB = 30;
+    const innerW = W - padL - padR;
+    const innerH = H - padT - padB;
+    const maxVal = Math.max(...annual.map((d) => d.citations), 1);
+    const barW = Math.max(8, (innerW / annual.length) * 0.68);
+    const step = innerW / annual.length;
+
+    const grid = [0, 0.5, 1]
+      .map((f) => {
+        const y = padT + innerH * (1 - f);
+        const val = Math.round(maxVal * f);
+        return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.1"/>
+                <text x="${padL - 6}" y="${y + 3.5}" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.6">${val}</text>`;
+      })
+      .join("");
+
+    const bars = annual
+      .map((d, i) => {
+        const h = (d.citations / maxVal) * innerH;
+        const x = padL + i * step + (step - barW) / 2;
+        const y = padT + innerH - h;
+        const showLabel = annual.length <= 10 || i % 2 === 0 || i === annual.length - 1;
+        return `<g>
+          <title>${d.year}: ${d.citations.toLocaleString("en-US")} citations</title>
+          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="#0f766e"/>
+          ${annual.length <= 12 ? `<text x="${(x + barW / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.8">${d.citations}</text>` : ""}
+          ${showLabel ? `<text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.65">${d.year}</text>` : ""}
+        </g>`;
+      })
+      .join("");
+
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual Google Scholar citation counts">${grid}${bars}</svg>`;
+  };
+
+  const renderPublicationOutputChart = (pubs) => {
+    const box = document.getElementById("chartPubOutput");
+    if (!box || !Array.isArray(pubs) || !pubs.length) return;
+    const byYear = {};
+    pubs.forEach((p) => {
+      if (p.year) byYear[p.year] = (byYear[p.year] || 0) + 1;
+    });
+    const years = Object.keys(byYear).map(Number).sort((a, b) => a - b);
+    let running = 0;
+    const series = years.map((y) => {
+      running += byYear[y];
+      return { year: y, count: byYear[y], cum: running };
     });
 
-    const formatAuthors = (raw) =>
-      raw.replace(/\b(M\.?\s*Shoeb[#*]?|Mohd\s+Shoeb[#*]?)\b/g, "<strong>$1</strong>");
+    const W = 520, H = 200, padL = 34, padR = 36, padT = 20, padB = 30;
+    const innerW = W - padL - padR;
+    const innerH = H - padT - padB;
+    const maxAnnual = Math.max(...series.map((d) => d.count), 1);
+    const maxCum = Math.max(...series.map((d) => d.cum), 1);
+    const step = innerW / series.length;
+    const barW = Math.max(10, step * 0.6);
 
-    const scholarLink = (title) =>
-      `https://scholar.google.com/scholar?q=${encodeURIComponent(title)}`;
+    const grid = [0, 0.5, 1]
+      .map((f) => {
+        const y = padT + innerH * (1 - f);
+        return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.1"/>
+                <text x="${padL - 6}" y="${y + 3.5}" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.6">${Math.round(maxAnnual * f)}</text>
+                <text x="${W - padR + 6}" y="${y + 3.5}" text-anchor="start" font-size="10" fill="#0f766e">${Math.round(maxCum * f)}</text>`;
+      })
+      .join("");
 
-    const renderPubs = () => {
-      const q = (pubSearch?.value || "").trim().toLowerCase();
-      const yr = pubYear?.value || "all";
-      const rl = pubRole?.value || "all";
-      const hasFilter = q !== "" || yr !== "all" || rl !== "all" || activeTopic !== "all";
+    const bars = series
+      .map((d, i) => {
+        const h = (d.count / maxAnnual) * innerH;
+        const x = padL + i * step + (step - barW) / 2;
+        const y = padT + innerH - h;
+        const color = d.year >= 2023 ? "#0f2342" : "#94a3b8";
+        return `<g>
+          <title>${d.year}: ${d.count} papers (cumulative: ${d.cum})</title>
+          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="${color}"/>
+          <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.8">${d.count}</text>
+          <text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.65">${String(d.year).slice(2)}</text>
+        </g>`;
+      })
+      .join("");
 
-      const filtered = PUBLICATIONS.filter((p) => {
-        if (activeTopic !== "all" && p.topic !== activeTopic) return false;
-        if (yr !== "all" && String(p.year) !== yr) return false;
-        if (rl !== "all" && p.role !== rl) return false;
-        if (q) {
-          const hay = `${p.title} ${p.journal} ${p.authors} ${p.date}`.toLowerCase();
-          if (!hay.includes(q)) return false;
+    const linePts = series
+      .map((d, i) => {
+        const x = padL + i * step + step / 2;
+        const y = padT + innerH - (d.cum / maxCum) * innerH;
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(" ");
+
+    const dots = series
+      .map((d, i) => {
+        const x = padL + i * step + step / 2;
+        const y = padT + innerH - (d.cum / maxCum) * innerH;
+        return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.8" fill="#0f766e"/>`;
+      })
+      .join("");
+
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual and cumulative publication output">
+      ${grid}${bars}
+      <polyline points="${linePts}" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      ${dots}
+    </svg>`;
+  };
+
+  const renderQuartilesChart = (q1Pct) => {
+    const box = document.getElementById("chartQuartiles");
+    if (!box) return;
+    const q1 = Math.max(0, Math.min(100, Number(q1Pct) || 80));
+    const other = 100 - q1;
+    box.innerHTML = `
+      <div class="seg-bar" role="img" aria-label="${q1}% Q1 journals, ${other}% other indexed journals">
+        <span style="width:${q1}%; background:#0f766e;"></span>
+        <span style="width:${other}%; background:#cbd5e1;"></span>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-item"><span class="legend-swatch" style="background:#0f766e;"></span><span>Q1 journals: <strong>${q1}%</strong></span></div>
+        <div class="legend-item"><span class="legend-swatch" style="background:#cbd5e1;"></span><span>Q2 / other: <strong>${other}%</strong></span></div>
+      </div>
+      <p class="small" style="margin:12px 0 0; font-size:12.5px;">Overall percentage from verified CV summary; per-journal JCR classifications are maintained manually in <code>data/publication_classification.json</code>.</p>
+    `;
+  };
+
+  const renderAuthorshipChart = (pubs) => {
+    const box = document.getElementById("chartAuthorship");
+    if (!box || !pubs.length) return;
+    const counts = { first: 0, corresponding: 0, equal: 0, coauthor: 0 };
+    pubs.forEach((p) => {
+      counts[p.role] = (counts[p.role] || 0) + 1;
+    });
+    const total = pubs.length;
+    const pct = (v) => ((v / total) * 100).toFixed(1);
+    box.innerHTML = `
+      <div class="seg-bar" role="img" aria-label="Authorship contribution breakdown">
+        <span style="width:${pct(counts.first)}%; background:#0f2342;" title="First author: ${counts.first}"></span>
+        <span style="width:${pct(counts.corresponding)}%; background:#0f766e;" title="Corresponding: ${counts.corresponding}"></span>
+        <span style="width:${pct(counts.equal)}%; background:#3b82f6;" title="Equal contribution: ${counts.equal}"></span>
+        <span style="width:${pct(counts.coauthor)}%; background:#94a3b8;" title="Co-author: ${counts.coauthor}"></span>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-item"><span class="legend-swatch" style="background:#0f2342;"></span><span>First author: <strong>${counts.first}</strong></span></div>
+        <div class="legend-item"><span class="legend-swatch" style="background:#0f766e;"></span><span>Corresponding (*): <strong>${counts.corresponding}</strong></span></div>
+        <div class="legend-item"><span class="legend-swatch" style="background:#3b82f6;"></span><span>Equal (#): <strong>${counts.equal}</strong></span></div>
+        <div class="legend-item"><span class="legend-swatch" style="background:#94a3b8;"></span><span>Co-author: <strong>${counts.coauthor}</strong></span></div>
+      </div>
+      <p class="small" style="margin:12px 0 0; font-size:12.5px;">Calculated directly from ${total} verified records in <code>data/publications.json</code>.</p>
+    `;
+  };
+
+  const renderHistoryChart = (snapshots) => {
+    const box = document.getElementById("chartHistory");
+    if (!box) return;
+    if (!Array.isArray(snapshots) || snapshots.length < 2) {
+      const countNote = snapshots?.length === 1
+        ? `1 daily snapshot recorded (${escHtml(snapshots[0].date_kst)}: ${fmtNum(snapshots[0].total_citations)} citations, h-index ${fmtNum(snapshots[0].h_index)}, i10-index ${fmtNum(snapshots[0].i10_index)}). Trend line appears automatically once 2+ days are recorded.`
+        : "Builds automatically after daily synchronizations — no historical data fabricated.";
+      box.innerHTML = `<div class="chart-empty">${countNote}</div>`;
+      return;
+    }
+    const W = 900, H = 190, padL = 52, padR = 52, padT = 18, padB = 30;
+    const innerW = W - padL - padR;
+    const innerH = H - padT - padB;
+    const minC = Math.min(...snapshots.map((s) => s.total_citations));
+    const maxC = Math.max(...snapshots.map((s) => s.total_citations));
+    const spanC = Math.max(maxC - minC, 1);
+    const maxH = Math.max(...snapshots.map((s) => Math.max(s.h_index || 0, s.i10_index || 0)), 1);
+
+    const xAt = (i) => padL + (i / (snapshots.length - 1)) * innerW;
+    const yC = (v) => padT + innerH - ((v - minC) / spanC) * innerH;
+    const yH = (v) => padT + innerH - (v / maxH) * innerH;
+
+    const citePts = snapshots.map((s, i) => `${xAt(i).toFixed(1)},${yC(s.total_citations).toFixed(1)}`).join(" ");
+    const hPts = snapshots.map((s, i) => `${xAt(i).toFixed(1)},${yH(s.h_index).toFixed(1)}`).join(" ");
+
+    const first = snapshots[0].date_kst;
+    const last = snapshots[snapshots.length - 1].date_kst;
+
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Historical citation and h-index progression">
+      <line x1="${padL}" y1="${padT}" x2="${W - padR}" y2="${padT}" stroke="currentColor" stroke-opacity="0.1"/>
+      <line x1="${padL}" y1="${padT + innerH}" x2="${W - padR}" y2="${padT + innerH}" stroke="currentColor" stroke-opacity="0.15"/>
+      <text x="${padL - 8}" y="${padT + 4}" text-anchor="end" font-size="10" fill="#0f766e">${fmtNum(maxC)}</text>
+      <text x="${padL - 8}" y="${padT + innerH + 4}" text-anchor="end" font-size="10" fill="#0f766e">${fmtNum(minC)}</text>
+      <text x="${W - padR + 8}" y="${padT + 4}" text-anchor="start" font-size="10" fill="#0f2342">h:${maxH}</text>
+      <polyline points="${citePts}" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+      <polyline points="${hPts}" fill="none" stroke="#0f2342" stroke-width="1.8" stroke-dasharray="5,4"/>
+      <text x="${padL}" y="${H - 10}" font-size="10" fill="currentColor" fill-opacity="0.65">${escHtml(first)}</text>
+      <text x="${W - padR}" y="${H - 10}" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.65">${escHtml(last)}</text>
+    </svg>`;
+  };
+
+  // 3. Load JSON data & render Dashboard + Publications
+  const bootstrapData = async () => {
+    const [metricsDoc, scholarPubsDoc, verifiedPubsDoc, classDoc, historyDoc] = await Promise.all([
+      fetchJsonSafe("data/scholar_metrics.json"),
+      fetchJsonSafe("data/scholar_publications.json"),
+      fetchJsonSafe("data/publications.json"),
+      fetchJsonSafe("data/publication_classification.json"),
+      fetchJsonSafe("data/citation_history.json")
+    ]);
+
+    const verifiedPubs =
+      (verifiedPubsDoc && Array.isArray(verifiedPubsDoc.publications) && verifiedPubsDoc.publications) ||
+      (typeof PUBLICATIONS !== "undefined" ? PUBLICATIONS : []);
+    const scholarArticles = (scholarPubsDoc && Array.isArray(scholarPubsDoc.articles)) ? scholarPubsDoc.articles : [];
+
+    // Build lookup of live Scholar citation counts by normalized title
+    const citeByTitle = new Map();
+    const matchedKeys = new Set();
+    scholarArticles.forEach((a) => {
+      const k = normTitle(a.title);
+      if (k) citeByTitle.set(k, a);
+    });
+
+    // Attach citation counts to verified CV publications without overwriting verified fields
+    const enrichedPubs = verifiedPubs.map((p) => {
+      const k = normTitle(p.title);
+      const match = citeByTitle.get(k);
+      if (match) matchedKeys.add(k);
+      return {
+        ...p,
+        citations: match ? match.citations : p.citations ?? null,
+        scholar_link: match?.link || p.scholar_link || null
+      };
+    });
+
+    // Identify newly detected Scholar papers not yet verified in CV DB
+    const unverifiedNew = scholarArticles.filter((a) => {
+      const k = normTitle(a.title);
+      return a.needs_verification && k && !matchedKeys.has(k);
+    });
+
+    // Manual classification metrics
+    const sciCount = classDoc?.sci_scie_indexed_publications ?? verifiedPubs.length;
+    const q1Pct = classDoc?.q1_journal_percentage ?? 80;
+    const sinceMar2023 = classDoc?.publications_since_march_2023 ?? 47;
+    const all2023 = classDoc?.cv_total_since_2023_all_months ?? 50;
+    const fallback = classDoc?.reference_fallbacks || { total_citations_display: "3,360+", h_index: 34 };
+
+    setText("mSciCount", fmtNum(sciCount));
+    setText("mQ1Pct", `${q1Pct}%`);
+    setText("mSince2023", fmtNum(sinceMar2023));
+    setText("mSince2023Sub", `${all2023} total dated 2023–2026`);
+
+    // Live Google Scholar metrics
+    const m = metricsDoc?.metrics || {};
+    const isSynced = metricsDoc?.sync_status === "ok" && m.total_citations !== null;
+    const syncBadge = document.getElementById("syncBadge");
+    const syncBadgeText = document.getElementById("syncBadgeText");
+
+    if (isSynced) {
+      setText("mCitations", fmtNum(m.total_citations));
+      setText("mCitationsSub", "Live from Google Scholar");
+      setText("mHIndex", fmtNum(m.h_index));
+      setText("mHIndexSub", m.recent_h_index != null ? `Recent: ${m.recent_h_index}` : "All-time index");
+      setText("mI10Index", fmtNum(m.i10_index));
+      setText("mI10Sub", m.recent_i10_index != null ? `Recent: ${m.recent_i10_index}` : "All-time index");
+      setText("mScholarPubs", m.total_listed_publications != null ? fmtNum(m.total_listed_publications) : "—");
+      setText("mRecentCitations", m.recent_citations != null ? fmtNum(m.recent_citations) : "—");
+      if (m.recent_period_label) {
+        const lbl = m.recent_period_label.replace("_", " ");
+        setText("mRecentLabel", `Citations (${lbl})`);
+      }
+      setText("lastSyncKst", metricsDoc.last_successful_update_kst || "Recently updated");
+
+      // Check staleness (> 36 hours since last successful UTC update)
+      let stale = false;
+      if (metricsDoc.last_successful_update_utc) {
+        const ageHours = (Date.now() - Date.parse(metricsDoc.last_successful_update_utc)) / 3600000;
+        stale = ageHours > 36;
+      }
+
+      if (syncBadge && syncBadgeText) {
+        syncBadge.classList.toggle("pending", stale);
+        syncBadgeText.textContent = stale
+          ? "Displayed metrics may be outdated — awaiting next sync."
+          : "Automatically synchronized with Google Scholar every 24 hours.";
+      }
+
+      const heroImpact = document.getElementById("heroImpact");
+      if (heroImpact) {
+        heroImpact.innerHTML = `${fmtNum(sciCount)} SCI-indexed papers · h-index: ${fmtNum(m.h_index)}<br>${fmtNum(m.total_citations)} citations · ${q1Pct}% in Q1 journals`;
+      }
+    } else {
+      setText("mCitations", fallback.total_citations_display || "3,360+");
+      setText("mCitationsSub", "CV reference · awaiting first live sync");
+      setText("mHIndex", fmtNum(fallback.h_index || 34));
+      setText("mHIndexSub", "CV reference · awaiting live sync");
+      setText("mI10Index", "—");
+      setText("mI10Sub", "Retrieved on first live sync");
+      setText("mScholarPubs", "—");
+      setText("mRecentCitations", "—");
+      setText("lastSyncKst", "Pending initial sync");
+      if (syncBadge && syncBadgeText) {
+        syncBadge.classList.add("pending");
+        syncBadgeText.textContent = "Pending initial Google Scholar sync (CV reference values shown).";
+      }
+    }
+
+    // Render analytics charts
+    renderAnnualCitationsChart(metricsDoc?.annual_citations || []);
+    renderPublicationOutputChart(enrichedPubs);
+    renderQuartilesChart(q1Pct);
+    renderAuthorshipChart(enrichedPubs);
+    renderHistoryChart(historyDoc?.snapshots || []);
+
+    // Render Newly Detected Google Scholar publications callout (if any)
+    const newBox = document.getElementById("newScholarPubs");
+    if (newBox && unverifiedNew.length > 0) {
+      newBox.hidden = false;
+      newBox.innerHTML = `
+        <h4>Newly Detected on Google Scholar (${unverifiedNew.length}) — Pending Verification</h4>
+        <ul>
+          ${unverifiedNew
+            .slice(0, 12)
+            .map(
+              (a) => `<li>
+                <strong>${escHtml(a.title)}</strong>${a.year ? ` (${a.year})` : ""}
+                ${a.publication ? ` · <em>${escHtml(a.publication)}</em>` : ""}
+                <span class="rtag" style="margin-left:6px;">Unverified DOI / Quartile / Role</span>
+              </li>`
+            )
+            .join("")}
+        </ul>
+      `;
+    }
+
+    // Publications list with search & filters
+    const pubList = document.getElementById("pubList");
+    const pubCount = document.getElementById("pubCount");
+    const pubSearch = document.getElementById("pubSearch");
+    const pubYear = document.getElementById("pubYear");
+    const pubRole = document.getElementById("pubRole");
+    const showAllBtn = document.getElementById("showAllPubs");
+    const pillButtons = Array.from(document.querySelectorAll(".fpill"));
+
+    let activeTopic = "all";
+    let showAll = false;
+
+    if (pubList) {
+      if (pubYear && pubYear.options.length <= 1) {
+        const years = [...new Set(enrichedPubs.map((p) => p.year))].sort((a, b) => b - a);
+        years.forEach((yr) => {
+          const opt = document.createElement("option");
+          opt.value = String(yr);
+          opt.textContent = String(yr);
+          pubYear.appendChild(opt);
+        });
+      }
+
+      const formatAuthors = (raw) =>
+        escHtml(raw).replace(/\b(M\.?\s*Shoeb[#*]?|Mohd\s+Shoeb[#*]?)\b/g, "<strong>$1</strong>");
+
+      const pubUrl = (p) =>
+        p.doi
+          ? `https://doi.org/${encodeURIComponent(p.doi)}`
+          : p.scholar_link || `https://scholar.google.com/scholar?q=${encodeURIComponent(p.title)}`;
+
+      const renderPubs = () => {
+        const q = (pubSearch?.value || "").trim().toLowerCase();
+        const yr = pubYear?.value || "all";
+        const rl = pubRole?.value || "all";
+        const hasFilter = q !== "" || yr !== "all" || rl !== "all" || activeTopic !== "all";
+
+        const filtered = enrichedPubs.filter((p) => {
+          if (activeTopic !== "all" && p.topic !== activeTopic) return false;
+          if (yr !== "all" && String(p.year) !== yr) return false;
+          if (rl !== "all" && p.role !== rl) return false;
+          if (q) {
+            const hay = `${p.title} ${p.journal} ${p.authors} ${p.date}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const listToShow = showAll || hasFilter ? filtered : filtered.filter((p) => p.featured);
+        const hiddenCount = filtered.length - listToShow.length;
+
+        pubList.innerHTML = listToShow
+          .map((p) => {
+            const badge = p.note
+              ? `<span class="rtag">${escHtml(p.note)}</span>`
+              : p.role === "first"
+                ? `<span class="rtag">First Author</span>`
+                : "";
+            const citeBadge =
+              typeof p.citations === "number" && p.citations > 0
+                ? `<span class="pub-cite-pill">${p.citations} cited</span>`
+                : "";
+            return `
+              <li>
+                <div class="yr">${p.year}<small>${escHtml(p.date)}</small></div>
+                <div>
+                  <div class="pub-title">
+                    <a href="${pubUrl(p)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title)}</a>
+                  </div>
+                  <div class="pub-authors">${formatAuthors(p.authors)}</div>
+                  <div class="pub-venue">
+                    <em>${escHtml(p.journal)}</em>
+                    ${badge}
+                    ${citeBadge}
+                  </div>
+                </div>
+              </li>
+            `;
+          })
+          .join("");
+
+        if (filtered.length === 0) {
+          pubList.innerHTML = `<li><div class="yr">—</div><div><p class="small">No matching publications found. Try clearing a filter.</p></div></li>`;
         }
-        return true;
+
+        if (pubCount) {
+          pubCount.textContent =
+            showAll || hasFilter
+              ? `Showing ${listToShow.length} of ${enrichedPubs.length} verified publications`
+              : `Showing ${listToShow.length} selected highlights · ${enrichedPubs.length} SCI-indexed publications listed in full`;
+        }
+
+        if (showAllBtn) {
+          if (hasFilter) {
+            showAllBtn.style.display = "none";
+          } else {
+            showAllBtn.style.display = "inline-flex";
+            showAllBtn.textContent = showAll
+              ? "Show selected highlights only"
+              : `Show all ${enrichedPubs.length} publications (+${hiddenCount} more)`;
+          }
+        }
+      };
+
+      pillButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          pillButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeTopic = btn.dataset.topic || "all";
+          renderPubs();
+        });
       });
 
-      const listToShow = showAll || hasFilter ? filtered : filtered.filter((p) => p.featured);
-      const hiddenCount = filtered.length - listToShow.length;
-
-      pubList.innerHTML = listToShow
-        .map((p) => {
-          const badge = p.note
-            ? `<span class="rtag">${p.note}</span>`
-            : p.role === "first"
-              ? `<span class="rtag">First Author</span>`
-              : "";
-          return `
-            <li>
-              <div class="yr">${p.year}<small>${p.date.split("/")[0]}/${p.year}</small></div>
-              <div>
-                <div class="pub-title">
-                  <a href="${scholarLink(p.title)}" target="_blank" rel="noopener noreferrer">${p.title}</a>
-                </div>
-                <div class="pub-authors">${formatAuthors(p.authors)}</div>
-                <div class="pub-venue">
-                  <em>${p.journal}</em>
-                  ${badge}
-                </div>
-              </div>
-            </li>
-          `;
-        })
-        .join("");
-
-      if (filtered.length === 0) {
-        pubList.innerHTML = `<li><div class="yr">—</div><div><p class="small">No matching publications found. Try clearing a filter.</p></div></li>`;
-      }
-
-      if (pubCount) {
-        if (showAll || hasFilter) {
-          pubCount.textContent = `Showing ${listToShow.length} of ${PUBLICATIONS.length} CV publications`;
-        } else {
-          pubCount.textContent = `Showing ${listToShow.length} selected highlights · ${PUBLICATIONS.length} SCI-indexed publications listed in full`;
-        }
-      }
-
-      if (showAllBtn) {
-        if (hasFilter) {
-          showAllBtn.style.display = "none";
-        } else {
-          showAllBtn.style.display = "inline-flex";
-          showAllBtn.textContent = showAll
-            ? "Show selected highlights only"
-            : `Show all ${PUBLICATIONS.length} publications (+${hiddenCount} more)`;
-        }
-      }
-    };
-
-    pillButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        pillButtons.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeTopic = btn.dataset.topic || "all";
+      pubSearch?.addEventListener("input", renderPubs);
+      pubYear?.addEventListener("change", renderPubs);
+      pubRole?.addEventListener("change", renderPubs);
+      showAllBtn?.addEventListener("click", () => {
+        showAll = !showAll;
         renderPubs();
       });
-    });
 
-    pubSearch?.addEventListener("input", renderPubs);
-    pubYear?.addEventListener("change", renderPubs);
-    pubRole?.addEventListener("change", renderPubs);
-    showAllBtn?.addEventListener("click", () => {
-      showAll = !showAll;
       renderPubs();
-    });
+    }
+  };
 
-    renderPubs();
-  }
+  bootstrapData();
 
-  // 4. Render conferences (highlight first 6, expandable to all 13)
-  const confGrid = document.getElementById("confGrid");
-  const toggleConfBtn = document.getElementById("toggleConfs");
-  let showAllConfs = false;
-
-  if (confGrid && typeof CONFERENCES !== "undefined") {
-    const renderConfs = () => {
-      const items = showAllConfs ? CONFERENCES : CONFERENCES.slice(0, 6);
-      confGrid.innerHTML = items
-        .map(
-          (c) => `
-          <article class="conf-card">
-            <div class="conf-meta">${c.date} · ${c.location}</div>
-            <div class="conf-title">${c.title}</div>
-            <div class="conf-venue">${c.venue}</div>
-          </article>
-        `
-        )
-        .join("");
-      if (toggleConfBtn) {
-        toggleConfBtn.textContent = showAllConfs
-          ? "Show fewer conferences"
-          : `Show all ${CONFERENCES.length} conferences & seminars`;
-      }
-    };
-    toggleConfBtn?.addEventListener("click", () => {
-      showAllConfs = !showAllConfs;
-      renderConfs();
-    });
-    renderConfs();
-  }
-
-  // 5. Copy email button in footer
+  // 4. Copy email button in footer
   const copyBtn = document.getElementById("copyEmail");
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
@@ -399,7 +709,7 @@
     });
   }
 
-  // 6. Active section highlight in sticky nav (single active item, cleared at top)
+  // 5. Active section highlight in sticky nav (single active item, cleared at top)
   const navLinks = Array.from(document.querySelectorAll("header.nav nav a"));
   const sections = navLinks
     .map((a) => ({ link: a, el: document.querySelector(a.getAttribute("href")) }))
@@ -415,9 +725,7 @@
         activeId = sections[sections.length - 1].el.id;
       } else if (marker >= firstTop) {
         for (const item of sections) {
-          if (item.el.offsetTop <= marker) {
-            activeId = item.el.id;
-          }
+          if (item.el.offsetTop <= marker) activeId = item.el.id;
         }
       }
 
