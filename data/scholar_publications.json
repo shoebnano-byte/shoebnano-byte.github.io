@@ -20,7 +20,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Separation and Purification Technology",
+      "topic": "remediation"
     },
     {
       "citation_id": "ikAR72IAAAAJ:xtoqd-5pKcoC",
@@ -36,7 +38,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Coordination Chemistry Reviews",
+      "topic": "review"
     },
     {
       "citation_id": "ikAR72IAAAAJ:SpbeaW3--B0C",
@@ -52,7 +56,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Power Sources",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:lmc2jWPfTJgC",
@@ -116,7 +122,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Coordination Chemistry Reviews",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:hMsQuOkrut0C",
@@ -132,7 +140,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Preparative Biochemistry & Biotechnology",
+      "topic": "other"
     },
     {
       "citation_id": "ikAR72IAAAAJ:LI9QrySNdTsC",
@@ -148,7 +158,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Power Sources",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:M7yex6snE4oC",
@@ -164,7 +176,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Chemical Engineering Journal",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:kz9GbA2Ns4gC",
@@ -180,7 +194,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Alloys and Compounds",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:WZBGuue-350C",
@@ -196,7 +212,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "ACS Applied Materials & Interfaces",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:HbR8gkJAVGIC",
@@ -212,7 +230,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Alloys and Compounds",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Dip1O2bNi0gC",
@@ -228,7 +248,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Hazardous Materials",
+      "topic": "pfas"
     },
     {
       "citation_id": "ikAR72IAAAAJ:foquWX3nUaYC",
@@ -244,7 +266,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "International Journal of Biological Macromolecules",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:-FonjvnnhkoC",
@@ -260,7 +284,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Separation and Purification Technology",
+      "topic": "pfas"
     },
     {
       "citation_id": "ikAR72IAAAAJ:S16KYo8Pm5AC",
@@ -276,7 +302,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Batteries & Supercaps",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:e_rmSamDkqQC",
@@ -292,7 +320,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Surfaces and Interfaces",
+      "topic": "pfas"
     },
     {
       "citation_id": "ikAR72IAAAAJ:7T2F9Uy0os0C",
@@ -352,8 +382,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:z_wVstp3MssC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-023",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -400,8 +430,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:uWiczbcajpAC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-016",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -432,8 +462,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Z5m8FVwuT1cC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-005",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -464,8 +494,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:BUYA1_V_uYcC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-013",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -480,8 +510,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:EYYDruWGBe4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-008",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -544,8 +574,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:p__nRnzSRKYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-011",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -560,8 +590,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:ILKRHgRFtOwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-007",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -592,8 +622,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:9vf0nzSNQJEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-034",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -624,8 +654,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:uJ-U7cs_P_0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-021",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -640,8 +670,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:N5tVd3kTz84C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-032",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -720,8 +750,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:2KloaMYe4IUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-026",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -848,8 +878,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:XiVPGOgt02cC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-043",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -868,7 +898,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Applied Catalysis B: Environmental",
+      "topic": "supercap"
     },
     {
       "citation_id": "ikAR72IAAAAJ:_B80troHkn4C",
@@ -880,8 +912,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:_B80troHkn4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-039",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -896,8 +928,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:5ugPr518TE4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-047",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -912,8 +944,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:t6usbXjVLHcC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-046",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -928,8 +960,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:eMMeJKvmdy0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-042",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -944,8 +976,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:JoZmwDi-zQgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-037",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -960,8 +992,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:PELIpwtuRlgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-044",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1008,8 +1040,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Mojj43d5GZwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-038",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1152,8 +1184,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:eJXPG6dFmWUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-055",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1264,8 +1296,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:K3LRdlH-MEoC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-064",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1344,8 +1376,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:WbkHhVStYXYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-065",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1392,8 +1424,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:OU6Ihb5iCvQC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-070",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1440,8 +1472,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:f2IySw72cVMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-076",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1492,7 +1524,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "AIP Conference Proceedings",
+      "topic": "remediation"
     },
     {
       "citation_id": "ikAR72IAAAAJ:b0M2c_1WBrUC",
@@ -1508,7 +1542,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "AIP Conference Proceedings",
+      "topic": "other"
     },
     {
       "citation_id": "ikAR72IAAAAJ:D03iK_w7-QYC",
@@ -1556,7 +1592,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "PloS one",
+      "topic": "other"
     },
     {
       "citation_id": "ikAR72IAAAAJ:fPk4N6BV_jEC",
@@ -1584,8 +1622,8 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:dfsIfKJdRG4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
       "last_seen_kst": "2026-12-29 18:36 KST",
-      "matched_verified_id": null,
-      "needs_verification": true,
+      "matched_verified_id": "cv-080",
+      "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
       "authorship_verified": false
@@ -1604,7 +1642,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "",
+      "topic": "other"
     },
     {
       "citation_id": "ikAR72IAAAAJ:9yKSN-GCB0IC",
@@ -1620,7 +1660,9 @@
       "needs_verification": true,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "AIP conference proceedings",
+      "topic": "other"
     },
     {
       "citation_id": "ikAR72IAAAAJ:u-x6o8ySG0sC",
