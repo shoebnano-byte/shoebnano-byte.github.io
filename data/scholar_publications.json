@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "author_id": "ikAR72IAAAAJ",
-  "last_successful_update_kst": "2026-12-29 18:36 KST",
+  "last_successful_update_kst": "2026-12-30 08:34 KST",
   "last_full_sync_kst": "2026-12-29 18:36 KST",
   "total_stored": 103,
-  "newly_detected_last_run": 103,
+  "newly_detected_last_run": 0,
+  "enriched_last_run": 0,
   "articles": [
     {
       "citation_id": "ikAR72IAAAAJ:q3CdL3IzO_QC",
@@ -15,7 +16,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:q3CdL3IzO_QC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -39,7 +40,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:xtoqd-5pKcoC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -63,7 +64,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:foquWX3nUaYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -87,7 +88,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:HbR8gkJAVGIC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -111,7 +112,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:SpbeaW3--B0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -135,7 +136,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Dip1O2bNi0gC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -159,7 +160,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:-FonjvnnhkoC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -183,7 +184,7 @@
       "citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:VaXvl8Fpj5cC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -207,7 +208,7 @@
       "citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:M7yex6snE4oC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -231,7 +232,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:S16KYo8Pm5AC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -255,7 +256,7 @@
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:e_rmSamDkqQC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -279,7 +280,7 @@
       "citations": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:LI9QrySNdTsC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -303,7 +304,7 @@
       "citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:kz9GbA2Ns4gC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -327,12 +328,13 @@
       "citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:lmc2jWPfTJgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-001",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Coordination Chemistry Reviews"
     },
     {
       "citation_id": "ikAR72IAAAAJ:b1wdh0AR-JQC",
@@ -343,12 +345,13 @@
       "citations": 11,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:b1wdh0AR-JQC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-002",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "International Journal of Biological Macromolecules"
     },
     {
       "citation_id": "ikAR72IAAAAJ:KUbvn5osdkgC",
@@ -359,12 +362,13 @@
       "citations": 10,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:KUbvn5osdkgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-004",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Industrial and Engineering Chemistry"
     },
     {
       "citation_id": "ikAR72IAAAAJ:WZBGuue-350C",
@@ -375,7 +379,7 @@
       "citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:WZBGuue-350C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -397,7 +401,7 @@
       "citations": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:hMsQuOkrut0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -421,12 +425,13 @@
       "citations": 35,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:7T2F9Uy0os0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-018",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Separation and Purification Technology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:AvfA0Oy_GE0C",
@@ -437,12 +442,13 @@
       "citations": 33,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:AvfA0Oy_GE0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-012",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Energy Storage"
     },
     {
       "citation_id": "ikAR72IAAAAJ:vDijr-p_gm4C",
@@ -453,12 +459,13 @@
       "citations": 31,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:vDijr-p_gm4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-017",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:z_wVstp3MssC",
@@ -469,12 +476,13 @@
       "citations": 30,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:z_wVstp3MssC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-023",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Small"
     },
     {
       "citation_id": "ikAR72IAAAAJ:URolC5Kub84C",
@@ -485,12 +493,13 @@
       "citations": 29,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:URolC5Kub84C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-014",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Environmental Chemical Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:ZfRJV9d4-WMC",
@@ -501,12 +510,13 @@
       "citations": 28,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:ZfRJV9d4-WMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-019",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Industrial and Engineering Chemistry"
     },
     {
       "citation_id": "ikAR72IAAAAJ:uWiczbcajpAC",
@@ -517,12 +527,13 @@
       "citations": 22,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:uWiczbcajpAC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-016",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Surfaces and Interfaces"
     },
     {
       "citation_id": "ikAR72IAAAAJ:vbGhcppDl1QC",
@@ -533,12 +544,13 @@
       "citations": 16,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:vbGhcppDl1QC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-009",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Energy Storage"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Z5m8FVwuT1cC",
@@ -549,12 +561,13 @@
       "citations": 16,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Z5m8FVwuT1cC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-005",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Environmental Research"
     },
     {
       "citation_id": "ikAR72IAAAAJ:zLWjf1WUPmwC",
@@ -565,12 +578,13 @@
       "citations": 15,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:zLWjf1WUPmwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-015",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Materials Chemistry and Physics"
     },
     {
       "citation_id": "ikAR72IAAAAJ:BUYA1_V_uYcC",
@@ -581,12 +595,13 @@
       "citations": 15,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:BUYA1_V_uYcC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-013",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Materials Chemistry A"
     },
     {
       "citation_id": "ikAR72IAAAAJ:EYYDruWGBe4C",
@@ -597,12 +612,13 @@
       "citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:EYYDruWGBe4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-008",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Chemical Engineering Journal"
     },
     {
       "citation_id": "ikAR72IAAAAJ:BwyfMAYsbu0C",
@@ -613,12 +629,13 @@
       "citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:BwyfMAYsbu0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-010",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "International Journal of Biological Macromolecules"
     },
     {
       "citation_id": "ikAR72IAAAAJ:g3aElNc5_aQC",
@@ -629,12 +646,13 @@
       "citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:g3aElNc5_aQC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-006",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Langmuir"
     },
     {
       "citation_id": "ikAR72IAAAAJ:kuK5TVdYjLIC",
@@ -645,12 +663,13 @@
       "citations": 10,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:kuK5TVdYjLIC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-003",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:p__nRnzSRKYC",
@@ -661,12 +680,13 @@
       "citations": 7,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:p__nRnzSRKYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-011",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Environmental Science: Nano"
     },
     {
       "citation_id": "ikAR72IAAAAJ:ILKRHgRFtOwC",
@@ -677,12 +697,13 @@
       "citations": 6,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:ILKRHgRFtOwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-007",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Surfaces and Interfaces"
     },
     {
       "citation_id": "ikAR72IAAAAJ:dTyEYWd-f8wC",
@@ -693,12 +714,13 @@
       "citations": 67,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:dTyEYWd-f8wC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-035",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Physics and Chemistry of Solids"
     },
     {
       "citation_id": "ikAR72IAAAAJ:9vf0nzSNQJEC",
@@ -709,12 +731,13 @@
       "citations": 60,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:9vf0nzSNQJEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-034",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:tKAzc9rXhukC",
@@ -725,12 +748,13 @@
       "citations": 37,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:tKAzc9rXhukC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-030",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Energy Storage"
     },
     {
       "citation_id": "ikAR72IAAAAJ:uJ-U7cs_P_0C",
@@ -741,12 +765,13 @@
       "citations": 37,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:uJ-U7cs_P_0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-021",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Energy Storage"
     },
     {
       "citation_id": "ikAR72IAAAAJ:N5tVd3kTz84C",
@@ -757,12 +782,13 @@
       "citations": 35,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:N5tVd3kTz84C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-032",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "ACS Sustainable Chemistry & Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:5awf1xo2G04C",
@@ -773,12 +799,13 @@
       "citations": 35,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:5awf1xo2G04C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-033",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:35r97b3x0nAC",
@@ -789,12 +816,13 @@
       "citations": 30,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:35r97b3x0nAC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-020",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Hazardous Materials"
     },
     {
       "citation_id": "ikAR72IAAAAJ:-_dYPAW6P2MC",
@@ -805,12 +833,13 @@
       "citations": 25,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:-_dYPAW6P2MC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-025",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Polymers"
     },
     {
       "citation_id": "ikAR72IAAAAJ:XD-gHx7UXLsC",
@@ -821,12 +850,13 @@
       "citations": 25,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:XD-gHx7UXLsC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-024",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Energy & Fuels"
     },
     {
       "citation_id": "ikAR72IAAAAJ:2KloaMYe4IUC",
@@ -837,12 +867,13 @@
       "citations": 24,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:2KloaMYe4IUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-026",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Polymers"
     },
     {
       "citation_id": "ikAR72IAAAAJ:kzcrU_BdoSEC",
@@ -853,12 +884,13 @@
       "citations": 24,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:kzcrU_BdoSEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-029",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Energy Chemistry"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Fu2w8maKXqMC",
@@ -869,12 +901,13 @@
       "citations": 19,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Fu2w8maKXqMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-031",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Environmental Chemical Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:evX43VCCuoAC",
@@ -885,12 +918,13 @@
       "citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:evX43VCCuoAC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-022",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Microchemical Journal"
     },
     {
       "citation_id": "ikAR72IAAAAJ:tzM49s52ZIMC",
@@ -901,12 +935,13 @@
       "citations": 12,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:tzM49s52ZIMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-027",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Molecules"
     },
     {
       "citation_id": "ikAR72IAAAAJ:NJ774b8OgUMC",
@@ -917,12 +952,13 @@
       "citations": 8,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:NJ774b8OgUMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-028",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Physics and Chemistry of Solids"
     },
     {
       "citation_id": "ikAR72IAAAAJ:AXPGKjj_ei8C",
@@ -933,7 +969,7 @@
       "citations": 84,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:AXPGKjj_ei8C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -957,12 +993,13 @@
       "citations": 176,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:HE397vMXCloC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-045",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Advances in colloid and interface science"
     },
     {
       "citation_id": "ikAR72IAAAAJ:1qzjygNMrQYC",
@@ -973,12 +1010,13 @@
       "citations": 132,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:1qzjygNMrQYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-050",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Separation and Purification Technology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:XiVPGOgt02cC",
@@ -989,12 +1027,13 @@
       "citations": 118,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:XiVPGOgt02cC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-043",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:_B80troHkn4C",
@@ -1005,12 +1044,13 @@
       "citations": 72,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:_B80troHkn4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-039",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Inorganic Chemistry Communications"
     },
     {
       "citation_id": "ikAR72IAAAAJ:5ugPr518TE4C",
@@ -1021,12 +1061,13 @@
       "citations": 58,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:5ugPr518TE4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-047",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Molecular Liquids"
     },
     {
       "citation_id": "ikAR72IAAAAJ:t6usbXjVLHcC",
@@ -1037,12 +1078,13 @@
       "citations": 51,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:t6usbXjVLHcC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-046",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Chemical Engineering Journal"
     },
     {
       "citation_id": "ikAR72IAAAAJ:eMMeJKvmdy0C",
@@ -1053,12 +1095,13 @@
       "citations": 44,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:eMMeJKvmdy0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-042",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Cleaner Production"
     },
     {
       "citation_id": "ikAR72IAAAAJ:JoZmwDi-zQgC",
@@ -1069,12 +1112,13 @@
       "citations": 43,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:JoZmwDi-zQgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-037",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Applied Clay Science"
     },
     {
       "citation_id": "ikAR72IAAAAJ:PELIpwtuRlgC",
@@ -1085,12 +1129,13 @@
       "citations": 42,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:PELIpwtuRlgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-044",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "ACS Sustainable Chemistry & Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:SdhP9T11ey4C",
@@ -1101,12 +1146,13 @@
       "citations": 32,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:SdhP9T11ey4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-040",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Polymers"
     },
     {
       "citation_id": "ikAR72IAAAAJ:wbdj-CoPYUoC",
@@ -1117,12 +1163,13 @@
       "citations": 25,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:wbdj-CoPYUoC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-049",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Pesticide Biochemistry and Physiology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Mojj43d5GZwC",
@@ -1133,12 +1180,13 @@
       "citations": 23,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Mojj43d5GZwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-038",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:eq2jaN3J8jMC",
@@ -1149,12 +1197,13 @@
       "citations": 19,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:eq2jaN3J8jMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-036",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Environmental Chemical Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:bnK-pcrLprsC",
@@ -1165,12 +1214,13 @@
       "citations": 19,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:bnK-pcrLprsC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-048",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Adhesion Science and Technology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Y5dfb0dijaUC",
@@ -1181,12 +1231,13 @@
       "citations": 15,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Y5dfb0dijaUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-041",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Inorganic Chemistry Communications"
     },
     {
       "citation_id": "ikAR72IAAAAJ:BrmTIyaxlBUC",
@@ -1197,12 +1248,13 @@
       "citations": 75,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:BrmTIyaxlBUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-051",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Materials Science in Semiconductor Processing"
     },
     {
       "citation_id": "ikAR72IAAAAJ:VOx2b1Wkg3QC",
@@ -1213,12 +1265,13 @@
       "citations": 65,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:VOx2b1Wkg3QC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-053",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Materials Chemistry and Physics"
     },
     {
       "citation_id": "ikAR72IAAAAJ:D_sINldO8mEC",
@@ -1229,12 +1282,13 @@
       "citations": 53,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:D_sINldO8mEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-054",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Scientific Reports"
     },
     {
       "citation_id": "ikAR72IAAAAJ:LPZeul_q3PIC",
@@ -1245,12 +1299,13 @@
       "citations": 39,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:LPZeul_q3PIC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-052",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Molecular Structure"
     },
     {
       "citation_id": "ikAR72IAAAAJ:geHnlv5EZngC",
@@ -1261,12 +1316,13 @@
       "citations": 34,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:geHnlv5EZngC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-056",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Surfaces and Interfaces"
     },
     {
       "citation_id": "ikAR72IAAAAJ:eJXPG6dFmWUC",
@@ -1277,12 +1333,13 @@
       "citations": 21,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:eJXPG6dFmWUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-055",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Adhesion Science and Technology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:4fKUyHm3Qg0C",
@@ -1293,12 +1350,13 @@
       "citations": 129,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:4fKUyHm3Qg0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-058",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Industrial and Engineering Chemistry"
     },
     {
       "citation_id": "ikAR72IAAAAJ:l7t_Zn2s7bgC",
@@ -1309,12 +1367,13 @@
       "citations": 83,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:l7t_Zn2s7bgC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-061",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Molecular Liquids"
     },
     {
       "citation_id": "ikAR72IAAAAJ:tS2w5q8j5-wC",
@@ -1325,12 +1384,13 @@
       "citations": 46,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:tS2w5q8j5-wC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-060",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Science: Advanced Materials and Devices"
     },
     {
       "citation_id": "ikAR72IAAAAJ:08ZZubdj9fEC",
@@ -1341,12 +1401,13 @@
       "citations": 33,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:08ZZubdj9fEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-059",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Materiomics"
     },
     {
       "citation_id": "ikAR72IAAAAJ:tOudhMTPpwUC",
@@ -1357,12 +1418,13 @@
       "citations": 29,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:tOudhMTPpwUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-063",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Nano Select"
     },
     {
       "citation_id": "ikAR72IAAAAJ:sSrBHYA8nusC",
@@ -1373,12 +1435,13 @@
       "citations": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:sSrBHYA8nusC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-057",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "ACS omega"
     },
     {
       "citation_id": "ikAR72IAAAAJ:K3LRdlH-MEoC",
@@ -1389,12 +1452,13 @@
       "citations": 23,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:K3LRdlH-MEoC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-064",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Arabian Journal for Science and Engineering"
     },
     {
       "citation_id": "ikAR72IAAAAJ:vRqMK49ujn8C",
@@ -1405,12 +1469,13 @@
       "citations": 11,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:vRqMK49ujn8C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-062",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Materials Science: Materials in Electronics"
     },
     {
       "citation_id": "ikAR72IAAAAJ:XiSMed-E-HIC",
@@ -1421,12 +1486,13 @@
       "citations": 134,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:XiSMed-E-HIC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-069",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "ACS omega"
     },
     {
       "citation_id": "ikAR72IAAAAJ:Tiz5es2fbqcC",
@@ -1437,12 +1503,13 @@
       "citations": 86,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:Tiz5es2fbqcC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-068",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Scientific reports"
     },
     {
       "citation_id": "ikAR72IAAAAJ:p2g8aNsByqUC",
@@ -1453,12 +1520,13 @@
       "citations": 82,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:p2g8aNsByqUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-066",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Materials Science and Engineering: C"
     },
     {
       "citation_id": "ikAR72IAAAAJ:WbkHhVStYXYC",
@@ -1469,12 +1537,13 @@
       "citations": 42,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:WbkHhVStYXYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-065",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Materials Science and Engineering: C"
     },
     {
       "citation_id": "ikAR72IAAAAJ:u9iWguZQMMsC",
@@ -1485,12 +1554,13 @@
       "citations": 26,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:u9iWguZQMMsC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-067",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "SN Applied Sciences"
     },
     {
       "citation_id": "ikAR72IAAAAJ:UxriW0iASnsC",
@@ -1501,12 +1571,13 @@
       "citations": 92,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:UxriW0iASnsC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-071",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Applied Surface Science"
     },
     {
       "citation_id": "ikAR72IAAAAJ:OU6Ihb5iCvQC",
@@ -1517,12 +1588,13 @@
       "citations": 25,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:OU6Ihb5iCvQC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-070",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Journal of Electronic Materials"
     },
     {
       "citation_id": "ikAR72IAAAAJ:xtRiw3GOFMkC",
@@ -1533,12 +1605,13 @@
       "citations": 66,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:xtRiw3GOFMkC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-074",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Materials Research Express"
     },
     {
       "citation_id": "ikAR72IAAAAJ:1sJd4Hv_s6UC",
@@ -1549,12 +1622,13 @@
       "citations": 53,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:1sJd4Hv_s6UC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-073",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "ACS omega"
     },
     {
       "citation_id": "ikAR72IAAAAJ:f2IySw72cVMC",
@@ -1565,12 +1639,13 @@
       "citations": 46,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:f2IySw72cVMC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-076",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "Applied Organometallic Chemistry"
     },
     {
       "citation_id": "ikAR72IAAAAJ:_xSYboBqXhAC",
@@ -1581,12 +1656,13 @@
       "citations": 30,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:_xSYboBqXhAC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-075",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:CHSYGLWDkRkC",
@@ -1597,12 +1673,13 @@
       "citations": 20,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:CHSYGLWDkRkC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-072",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Nano-structures & Nano-objects"
     },
     {
       "citation_id": "ikAR72IAAAAJ:NhqRSupF_l8C",
@@ -1613,7 +1690,7 @@
       "citations": 6,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:NhqRSupF_l8C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": false,
@@ -1631,7 +1708,7 @@
       "citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:b0M2c_1WBrUC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": false,
@@ -1649,12 +1726,13 @@
       "citations": 146,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:D03iK_w7-QYC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-078",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "International journal of biological macromolecules"
     },
     {
       "citation_id": "ikAR72IAAAAJ:pyW8ca7W8N0C",
@@ -1665,12 +1743,13 @@
       "citations": 115,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:pyW8ca7W8N0C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-077",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Frontiers in Cellular and Infection Microbiology"
     },
     {
       "citation_id": "ikAR72IAAAAJ:u_35RYKgDlwC",
@@ -1681,7 +1760,7 @@
       "citations": 79,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:u_35RYKgDlwC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": true,
@@ -1705,12 +1784,13 @@
       "citations": 77,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:fPk4N6BV_jEC",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-079",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": true
+      "authorship_verified": true,
+      "journal": "Journal of Alloys and Compounds"
     },
     {
       "citation_id": "ikAR72IAAAAJ:dfsIfKJdRG4C",
@@ -1721,12 +1801,13 @@
       "citations": 52,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:dfsIfKJdRG4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": "cv-080",
       "needs_verification": false,
       "doi_verified": false,
       "quartile_verified": false,
-      "authorship_verified": false
+      "authorship_verified": false,
+      "journal": "PloS one"
     },
     {
       "citation_id": "ikAR72IAAAAJ:k8Z6L05lTy4C",
@@ -1737,7 +1818,7 @@
       "citations": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ikAR72IAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ikAR72IAAAAJ:k8Z6L05lTy4C",
       "first_seen_kst": "2026-12-29 18:36 KST",
-      "last_seen_kst": "2026-12-29 18:36 KST",
+      "last_seen_kst": "2026-12-30 08:34 KST",
       "matched_verified_id": null,
       "needs_verification": true,
       "doi_verified": false,
