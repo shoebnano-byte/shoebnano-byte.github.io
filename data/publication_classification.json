@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "description": "Manually maintained academic metrics and classifications. Edit this file to update SCI/SCIE counts, Q1 percentages, and JCR classifications.",
+  "last_manually_verified": "2026-12-29",
+  "sci_scie_indexed_publications": 82,
+  "q1_journal_percentage": 80,
+  "publications_since_march_2023": 47,
+  "publications_since_march_2023_note": "Calculated from verified CV records dated 03/2023 or later (13 in 2023 Mar–Dec, 16 in 2024, 17 in 2025, 2 in 2026).",
+  "cv_total_since_2023_all_months": 50,
+  "jcr_quartile_distribution": {
+    "Q1": 80,
+    "Q2_or_other": 20,
+    "note": "Overall percentage from CV profile summary ('80% in Q1 journals'); update per-journal quartiles in data/publications.json as JCR classifications are verified."
+  },
+  "authorship_summary": {
+    "first_author": 20,
+    "corresponding_author": 20,
+    "equal_contribution": 14,
+    "co_author": 28,
+    "calculated_from": "data/publications.json"
+  },
+  "reference_fallbacks": {
+    "total_citations_display": "3,360+",
+    "total_citations": 3360,
+    "h_index": 34,
+    "note": "CV reference values displayed only until the first successful live Google Scholar synchronization."
+  },
+  "maintenance_policy": {
+    "sci_scie_count": "manually_maintained",
+    "q1_percentage": "manually_maintained",
+    "jcr_quartiles": "manually_maintained",
+    "google_scholar_metrics": "auto_synced_every_24h"
+  }
+}
