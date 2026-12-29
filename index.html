@@ -722,7 +722,7 @@
           </div>
         </div>
 
-        <p class="small">Search and filter all 82 SCI-indexed publications from the CV (2013–2026). Legend: <strong>*</strong> Corresponding author · <strong>#</strong> Equal contribution.</p>
+        <p class="small" id="pubIntro">Search and filter all publications (<span id="pubIntroCount">82</span> listed, <span id="pubYearRange">2013–2026</span>). SCI/SCIE-indexed count maintained separately. Legend: <strong>*</strong> Corresponding author · <strong>#</strong> Equal contribution.</p>
 
         <div class="pub-controls">
           <input class="pub-search" id="pubSearch" type="search" placeholder="Search title, journal, author, or material (e.g. MXene, PFOA, MOF)…">
@@ -734,6 +734,7 @@
             <option value="first">First author</option>
             <option value="corresponding">Corresponding (*)</option>
             <option value="equal">Equal contribution (#)</option>
+            <option value="coauthor">Co-author</option>
           </select>
         </div>
 
@@ -751,8 +752,6 @@
         </div>
 
         <ol class="plist" id="pubList"></ol>
-
-        <div id="newScholarPubs" class="new-pubs-box" hidden></div>
 
         <div class="pub-more">
           <button type="button" class="sch" id="showAllPubs">Show all 82 publications</button>
