@@ -176,7 +176,8 @@ header.nav {
 
 .portrait {
   width: clamp(160px, 18vw, 220px);
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 4.6;
+  height: auto;
   object-fit: cover;
   object-position: center 20%;
   border-radius: var(--radius-md);
@@ -556,7 +557,8 @@ details.pj > summary::-webkit-details-marker {
 .cover img {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: contain;
+  background: #f7f8fa;
 }
 
 .cover-foot {
@@ -1049,8 +1051,20 @@ details.pj[open] > summary .tog {
 /* Skills & Service */
 .sk {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  gap: 28px 36px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 32px;
+}
+
+@media (max-width: 1080px) {
+  .sk {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .sk {
+    grid-template-columns: 1fr;
+  }
 }
 
 .sk h3 {
