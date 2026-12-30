@@ -240,16 +240,18 @@
   const renderAnnualCitationsChart = (annual) => {
     const box = document.getElementById("chartAnnualCitations");
     if (!box) return;
-    if (!Array.isArray(annual) || annual.length === 0) {
+    const filtered = Array.isArray(annual) ? annual.filter((d) => d.year >= 2019) : [];
+    const data = filtered.length ? filtered : (Array.isArray(annual) ? annual : []);
+    if (!data.length) {
       box.innerHTML = `<div class="chart-empty">Annual citation counts appear automatically after the first Google Scholar sync.</div>`;
       return;
     }
-    const W = 520, H = 200, padL = 42, padR = 14, padT = 18, padB = 30;
+    const W = 520, H = 200, padL = 42, padR = 14, padT = 20, padB = 30;
     const innerW = W - padL - padR;
     const innerH = H - padT - padB;
-    const maxVal = Math.max(...annual.map((d) => d.citations), 1);
-    const barW = Math.max(8, (innerW / annual.length) * 0.68);
-    const step = innerW / annual.length;
+    const maxVal = Math.max(...data.map((d) => d.citations), 1);
+    const barW = Math.max(12, (innerW / data.length) * 0.64);
+    const step = innerW / data.length;
 
     const grid = [0, 0.5, 1]
       .map((f) => {
@@ -260,22 +262,21 @@
       })
       .join("");
 
-    const bars = annual
+    const bars = data
       .map((d, i) => {
         const h = (d.citations / maxVal) * innerH;
         const x = padL + i * step + (step - barW) / 2;
         const y = padT + innerH - h;
-        const showLabel = annual.length <= 10 || i % 2 === 0 || i === annual.length - 1;
         return `<g>
           <title>${d.year}: ${d.citations.toLocaleString("en-US")} citations</title>
           <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="#0f766e"/>
-          ${annual.length <= 12 ? `<text x="${(x + barW / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.8">${d.citations}</text>` : ""}
-          ${showLabel ? `<text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.65">${d.year}</text>` : ""}
+          <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.85">${d.citations}</text>
+          <text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.65">${d.year}</text>
         </g>`;
       })
       .join("");
 
-    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual Google Scholar citation counts">${grid}${bars}</svg>`;
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual Google Scholar citation counts from 2019">${grid}${bars}</svg>`;
   };
 
   const renderPublicationOutputChart = (pubs) => {
@@ -570,6 +571,11 @@
     const syncBadgeText = document.getElementById("syncBadgeText");
 
     if (isSynced) {
+      const annualArr = Array.isArray(metricsDoc?.annual_citations) ? metricsDoc.annual_citations : [];
+      const from2019 = annualArr
+        .filter((d) => Number(d.year) >= 2019)
+        .reduce((sum, d) => sum + (Number(d.citations) || 0), 0);
+
       setText("mCitations", fmtNum(m.total_citations));
       setText("mCitationsSub", "Live from Google Scholar");
       setText("mHIndex", fmtNum(m.h_index));
@@ -577,25 +583,9 @@
       setText("mI10Index", fmtNum(m.i10_index));
       setText("mI10Sub", m.recent_i10_index != null ? `Recent: ${m.recent_i10_index}` : "All-time index");
       setText("mScholarPubs", m.total_listed_publications != null ? fmtNum(m.total_listed_publications) : "—");
-      setText("mRecentCitations", m.recent_citations != null ? fmtNum(m.recent_citations) : "—");
-      if (m.recent_period_label) {
-        const lbl = m.recent_period_label.replace("_", " ");
-        setText("mRecentLabel", `Citations (${lbl})`);
-      }
-      setText("lastSyncKst", metricsDoc.last_successful_update_kst || "Recently updated");
-
-      let stale = false;
-      if (metricsDoc.last_successful_update_utc) {
-        const ageHours = (Date.now() - Date.parse(metricsDoc.last_successful_update_utc)) / 3600000;
-        stale = ageHours > 24 * 35;
-      }
-
-      if (syncBadge && syncBadgeText) {
-        syncBadge.classList.toggle("pending", stale);
-        syncBadgeText.textContent = stale
-          ? "Displayed metrics may be outdated — awaiting next sync."
-          : "Automatically synchronized with Google Scholar monthly.";
-      }
+      setText("mRecentCitations", from2019 > 0 ? fmtNum(from2019) : "—");
+      setText("mRecentLabel", "Citations (from 2019)");
+      setText("mRecentSub", "Google Scholar");
 
       const heroImpact = document.getElementById("heroImpact");
       if (heroImpact) {
@@ -614,11 +604,8 @@
       setText("mI10Sub", "Retrieved on first live sync");
       setText("mScholarPubs", "—");
       setText("mRecentCitations", "—");
-      setText("lastSyncKst", "Pending initial sync");
-      if (syncBadge && syncBadgeText) {
-        syncBadge.classList.add("pending");
-        syncBadgeText.textContent = "Pending initial Google Scholar sync (CV reference values shown).";
-      }
+      setText("mRecentLabel", "Citations (from 2019)");
+      setText("mRecentSub", "Google Scholar");
     }
 
     // Render analytics charts (verified CV charts remain strictly based on verifiedPubs)
