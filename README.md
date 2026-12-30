@@ -10,12 +10,12 @@ A responsive, single-page academic portfolio hosted on **GitHub Pages** (`https:
 - **GitHub Actions repository secret:** `WEBPAGE` (never hardcoded or exposed in client-side code)
 - **Environment variable in workflow & Python script:** `SERPAPI_API_KEY` (`${{ secrets.WEBPAGE }}`)
 - **Target operating cost:** **$0 / month** (Free Plan allowance: 250 searches/month; script enforces a conservative hard budget of **200 searches/month**)
-- **Synchronization schedule:** **Monthly on the 30th of each month** (`cron: '17 18 30 * *'`, ~3:17 AM KST; note February has no 30th) plus manual execution via `workflow_dispatch`
+- **Synchronization schedule:** **Monthly on the 28th of every month** (`cron: '17 18 28 * *'`, ~3:17 AM KST; runs all 12 months including February) plus manual execution via `workflow_dispatch`
 
 ### Estimated Monthly API Usage
 | Task | Frequency | Est. Requests / Month |
 |---|---|---:|
-| Metrics + annual citations + latest 100 papers (full sweep if >100) | Monthly (30th) | ~2 |
+| Metrics + annual citations + latest 100 papers (full sweep if >100) | Monthly (28th) | ~2 |
 | Manual runs & occasional retries | On demand | ~2–5 |
 | **Total estimated** | | **~4–7 / 250** |
 
