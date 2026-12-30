@@ -404,8 +404,8 @@
     if (!box) return;
     if (!Array.isArray(snapshots) || snapshots.length < 2) {
       const countNote = snapshots?.length === 1
-        ? `1 daily snapshot recorded (${escHtml(snapshots[0].date_kst)}: ${fmtNum(snapshots[0].total_citations)} citations, h-index ${fmtNum(snapshots[0].h_index)}, i10-index ${fmtNum(snapshots[0].i10_index)}). Trend line appears automatically once 2+ days are recorded.`
-        : "Builds automatically after daily synchronizations — no historical data fabricated.";
+        ? `1 snapshot recorded (${escHtml(snapshots[0].date_kst)}: ${fmtNum(snapshots[0].total_citations)} citations, h-index ${fmtNum(snapshots[0].h_index)}, i10-index ${fmtNum(snapshots[0].i10_index)}). Trend line appears automatically once 2+ monthly snapshots are recorded.`
+        : "Builds automatically after monthly synchronizations — no historical data fabricated.";
       box.innerHTML = `<div class="chart-empty">${countNote}</div>`;
       return;
     }
@@ -587,14 +587,14 @@
       let stale = false;
       if (metricsDoc.last_successful_update_utc) {
         const ageHours = (Date.now() - Date.parse(metricsDoc.last_successful_update_utc)) / 3600000;
-        stale = ageHours > 36;
+        stale = ageHours > 24 * 35;
       }
 
       if (syncBadge && syncBadgeText) {
         syncBadge.classList.toggle("pending", stale);
         syncBadgeText.textContent = stale
           ? "Displayed metrics may be outdated — awaiting next sync."
-          : "Automatically synchronized with Google Scholar every 24 hours.";
+          : "Automatically synchronized with Google Scholar monthly.";
       }
 
       const heroImpact = document.getElementById("heroImpact");
