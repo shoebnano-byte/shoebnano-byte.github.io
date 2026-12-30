@@ -773,7 +773,137 @@
     });
   }
 
-  // 5. Active section highlight in sticky nav (single active item, cleared at top)
+  // 6. Interactive Peer Review publisher-logo accordion
+  const REVIEW_PUBLISHERS = {
+    acs: {
+      title: "American Chemical Society (ACS) — 17 journals",
+      verified: "113 verified completed reviews (ACS Paragon Plus)",
+      journals: [
+        "ACS Applied Electronic Materials",
+        "ACS Applied Energy Materials",
+        "ACS Applied Engineering Materials",
+        "ACS Applied Materials & Interfaces",
+        "ACS Applied Nano Materials",
+        "ACS Applied Polymer Materials",
+        "ACS ES&T Water",
+        "ACS Omega",
+        "ACS Sustainable Chemistry & Engineering",
+        "ACS Sustainable Resource Management",
+        "Energy & Fuels",
+        "Environmental Science & Technology",
+        "Industrial & Engineering Chemistry Research",
+        "Journal of Agricultural and Food Chemistry",
+        "Journal of the American Chemical Society",
+        "Langmuir",
+        "The Journal of Physical Chemistry"
+      ]
+    },
+    rsc: {
+      title: "Royal Society of Chemistry (RSC) — 4 journals",
+      verified: null,
+      journals: [
+        "Journal of Materials Chemistry",
+        "Journal of Materials Chemistry A",
+        "Journal of Materials Chemistry C",
+        "Physical Chemistry Chemical Physics"
+      ]
+    },
+    elsevier: {
+      title: "Elsevier — 12 journals",
+      verified: null,
+      journals: [
+        "Journal of Alloys and Compounds Communications",
+        "Journal of Energy Storage",
+        "Journal of Environmental Chemical Engineering",
+        "Journal of Molecular Structure",
+        "Chemical Engineering Journal",
+        "Ceramics International",
+        "International Journal of Biological Macromolecules",
+        "Materials Chemistry and Physics",
+        "Materials Today Sustainability",
+        "Microchemical Journal",
+        "South African Journal of Chemical Engineering",
+        "Agriculture"
+      ]
+    },
+    wiley: {
+      title: "Wiley — 15 journals",
+      verified: null,
+      journals: [
+        "Advanced Composite Materials",
+        "Advanced Energy Materials",
+        "Advanced Engineering Materials",
+        "Advanced Functional Materials",
+        "Advanced Materials Interfaces",
+        "Batteries & Supercaps",
+        "ChemSusChem",
+        "Energy & Environment",
+        "Energy Technology",
+        "Small",
+        "Journal of Polymer Science",
+        "Journal of Polymer Science, Part A: Polymer Chemistry",
+        "Journal of the American Ceramic Society",
+        "Journal of the Chinese Chemical Society",
+        "Applied Organometallic Chemistry"
+      ]
+    },
+    others: {
+      title: "MDPI, IOP Publishing & Other Journals — 12 journals",
+      verified: null,
+      journals: [
+        "Materials",
+        "Materials Research Express",
+        "Journal of Taibah University for Science",
+        "Nanomaterials",
+        "Nanotechnology",
+        "Molecules",
+        "Plants",
+        "PLOS ONE",
+        "Waste and Biomass Valorization",
+        "Scientific Reports",
+        "Energy Sources, Part A",
+        "Environmental Science and Pollution Research International"
+      ]
+    }
+  };
+
+  const logoBtns = Array.from(document.querySelectorAll(".pub-logo-btn"));
+  const reviewPanel = document.getElementById("reviewPanel");
+  const reviewPanelTitle = document.getElementById("reviewPanelTitle");
+  const reviewVerifiedPill = document.getElementById("reviewVerifiedPill");
+  const reviewPanelList = document.getElementById("reviewPanelList");
+  let activePublisher = null;
+
+  if (logoBtns.length && reviewPanel && reviewPanelTitle && reviewPanelList) {
+    logoBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.publisher;
+        if (activePublisher === key) {
+          activePublisher = null;
+          reviewPanel.hidden = true;
+          logoBtns.forEach((b) => b.setAttribute("aria-expanded", "false"));
+          return;
+        }
+        const info = REVIEW_PUBLISHERS[key];
+        if (!info) return;
+        activePublisher = key;
+        logoBtns.forEach((b) => b.setAttribute("aria-expanded", String(b === btn)));
+        reviewPanelTitle.textContent = info.title;
+        if (reviewVerifiedPill) {
+          if (info.verified) {
+            reviewVerifiedPill.textContent = info.verified;
+            reviewVerifiedPill.hidden = false;
+          } else {
+            reviewVerifiedPill.hidden = true;
+          }
+        }
+        reviewPanelList.innerHTML = info.journals.map((j) => `<span>${escHtml(j)}</span>`).join("");
+        reviewPanel.hidden = false;
+      });
+    });
+  }
+
+  // 7. Active section highlight in sticky nav (single active item, cleared at top)
   const navLinks = Array.from(document.querySelectorAll("header.nav nav a"));
   const sections = navLinks
     .map((a) => ({ link: a, el: document.querySelector(a.getAttribute("href")) }))
