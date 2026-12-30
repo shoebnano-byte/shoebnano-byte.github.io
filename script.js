@@ -799,13 +799,22 @@
       ]
     },
     rsc: {
-      title: "Royal Society of Chemistry (RSC) — 4 journals",
+      title: "Royal Society of Chemistry (RSC) — 13 journals",
       verified: null,
       journals: [
-        "Journal of Materials Chemistry",
+        "Analytical Methods",
+        "ChemComm",
+        "Dalton Transactions",
+        "Environmental Science: Advances",
+        "Environmental Science: Nano",
+        "Environmental Science: Water Research & Technology",
+        "Industrial Chemistry & Materials",
         "Journal of Materials Chemistry A",
         "Journal of Materials Chemistry C",
-        "Physical Chemistry Chemical Physics"
+        "Nanoscale",
+        "New Journal of Chemistry",
+        "Physical Chemistry Chemical Physics (PCCP)",
+        "Sustainable Energy & Fuels"
       ]
     },
     elsevier: {
