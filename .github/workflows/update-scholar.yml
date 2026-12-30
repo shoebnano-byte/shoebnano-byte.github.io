@@ -2,8 +2,8 @@ name: Update Google Scholar Metrics
 
 on:
   schedule:
-    # Runs once every 24 hours at ~03:17 AM Korea Standard Time (18:17 UTC)
-    - cron: '17 18 * * *'
+    # Runs monthly on the 30th of each month at ~03:17 AM Korea Standard Time (18:17 UTC on day 30; note: February has no 30th)
+    - cron: '17 18 30 * *'
   workflow_dispatch:
     inputs:
       full_sync:
@@ -31,7 +31,7 @@ jobs:
     timeout-minutes: 5
     env:
       SERPAPI_API_KEY: ${{ secrets.WEBPAGE }}
-      FULL_SYNC: ${{ github.event.inputs.full_sync || 'false' }}
+      FULL_SYNC: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.full_sync || 'false' }}
 
     steps:
       - name: Checkout repository
