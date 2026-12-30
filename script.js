@@ -953,4 +953,45 @@
     window.addEventListener("resize", updateActiveNav, { passive: true });
     updateActiveNav();
   }
+  // 8. Weekly visitor view counter (parallel to footer copyright, resets every ISO week)
+  const viewCounter = document.getElementById("viewCounter");
+  const viewCountValue = document.getElementById("viewCountValue");
+  if (viewCounter && viewCountValue) {
+    const getIsoWeekKey = (date) => {
+      const d = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
+      const dayNum = d.getUTCDay() || 7;
+      d.setUTCDate(d.getUTCDate() + 4 - dayNum);
+      const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+      const weekNo = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+      return `${d.getUTCFullYear()}-W${String(weekNo).padStart(2, "0")}`;
+    };
+
+    const weekKey = getIsoWeekKey(new Date());
+    const storageKey = `shoebnano_viewed_${weekKey}`;
+    const alreadyCounted = (() => {
+      try {
+        return sessionStorage.getItem(storageKey) === "1";
+      } catch {
+        return false;
+      }
+    })();
+
+    const action = alreadyCounted ? "get" : "hit";
+    fetch(`https://abacus.jasoncameron.dev/${action}/shoebnano-byte.github.io/views-${weekKey}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data.value === "number" && Number.isFinite(data.value)) {
+          if (!alreadyCounted) {
+            try {
+              sessionStorage.setItem(storageKey, "1");
+            } catch {}
+          }
+          viewCountValue.textContent = data.value.toLocaleString("en-US");
+          viewCounter.hidden = false;
+        }
+      })
+      .catch(() => {
+        // Keep hidden gracefully if offline or blocked by privacy extensions
+      });
+  }
 })();
