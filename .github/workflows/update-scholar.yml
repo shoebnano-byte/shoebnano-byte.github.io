@@ -2,8 +2,8 @@ name: Update Google Scholar Metrics
 
 on:
   schedule:
-    # Runs monthly on the 30th of each month at ~03:17 AM Korea Standard Time (18:17 UTC on day 30; note: February has no 30th)
-    - cron: '17 18 30 * *'
+    # Runs monthly on the 28th of every month (all 12 months, incl. Feb) at ~03:17 AM Korea Standard Time (18:17 UTC)
+    - cron: '17 18 28 * *'
   workflow_dispatch:
     inputs:
       full_sync:
