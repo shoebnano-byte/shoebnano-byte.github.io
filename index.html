@@ -779,32 +779,56 @@
           </div>
         </div>
 
-        <div class="two">
-          <div>
+        <div class="review-section" id="peer-review">
+          <div class="review-head">
             <h3>Peer Review Experience</h3>
-            <div class="rev-group">
-              <strong>American Chemical Society (ACS)</strong>
-              ACS Applied Electronic Materials; ACS Applied Energy Materials; ACS Applied Engineering Materials; ACS Applied Materials &amp; Interfaces; ACS Applied Nano Materials; ACS Applied Polymer Materials; ACS ES&amp;T Water; ACS Omega; ACS Sustainable Chemistry &amp; Engineering; ACS Sustainable Resource Management; Energy &amp; Fuels; Environmental Science &amp; Technology; Industrial &amp; Engineering Chemistry Research; Journal of Agricultural and Food Chemistry; Journal of the American Chemical Society; Langmuir; The Journal of Physical Chemistry
-            </div>
-            <div class="rev-group">
-              <strong>Royal Society of Chemistry (RSC)</strong>
-              Journal of Materials Chemistry; Journal of Materials Chemistry A; Journal of Materials Chemistry C; Physical Chemistry Chemical Physics
-            </div>
-            <div class="rev-group">
-              <strong>Elsevier</strong>
-              Journal of Alloys and Compounds Communications; Journal of Energy Storage; Journal of Environmental Chemical Engineering; Journal of Molecular Structure; Chemical Engineering Journal; Ceramics International; International Journal of Biological Macromolecules; Materials Chemistry and Physics; Materials Today Sustainability; Microchemical Journal; South African Journal of Chemical Engineering; Agriculture
-            </div>
+            <span class="small">Select a publisher logo to expand the journal list (60 journals across 5 groups).</span>
           </div>
 
-          <div>
-            <h3>Wiley &amp; Other Journals</h3>
-            <div class="rev-group">
-              <strong>Wiley</strong>
-              Advanced Composite Materials; Advanced Energy Materials; Advanced Engineering Materials; Advanced Functional Materials; Advanced Materials Interfaces; Batteries &amp; Supercaps; ChemSusChem; Energy &amp; Environment; Energy Technology; Small; Journal of Polymer Science; Journal of Polymer Science, Part A: Polymer Chemistry; Journal of the American Ceramic Society; Journal of the Chinese Chemical Society; Applied Organometallic Chemistry
+          <div class="review-logos" role="tablist" aria-label="Peer review publishers">
+            <button type="button" class="pub-logo-btn" data-publisher="acs" aria-expanded="false" aria-controls="reviewPanel">
+              <img src="assets/pub-acs.png" alt="ACS Publications" loading="lazy">
+              <span class="pub-logo-meta">ACS · 17 journals</span>
+            </button>
+            <button type="button" class="pub-logo-btn" data-publisher="rsc" aria-expanded="false" aria-controls="reviewPanel">
+              <img src="assets/pub-rsc.jpg" alt="Royal Society of Chemistry" loading="lazy">
+              <span class="pub-logo-meta">RSC · 4 journals</span>
+            </button>
+            <button type="button" class="pub-logo-btn" data-publisher="elsevier" aria-expanded="false" aria-controls="reviewPanel">
+              <img src="assets/pub-elsevier.jpg" alt="Elsevier" loading="lazy">
+              <span class="pub-logo-meta">Elsevier · 12 journals</span>
+            </button>
+            <button type="button" class="pub-logo-btn" data-publisher="wiley" aria-expanded="false" aria-controls="reviewPanel">
+              <img src="assets/pub-wiley.jpg" alt="Wiley" loading="lazy">
+              <span class="pub-logo-meta">Wiley · 15 journals</span>
+            </button>
+            <button type="button" class="pub-logo-btn" data-publisher="others" aria-expanded="false" aria-controls="reviewPanel">
+              <img src="assets/pub-others.jpg" alt="MDPI, IOP Publishing, and other peer-reviewed journals" loading="lazy">
+              <span class="pub-logo-meta">Others · 12 journals</span>
+            </button>
+          </div>
+
+          <div class="review-panel" id="reviewPanel" hidden>
+            <div class="review-panel-head">
+              <h4 id="reviewPanelTitle">Publisher</h4>
+              <span class="review-verified-pill" id="reviewVerifiedPill" hidden></span>
             </div>
-            <div class="rev-group">
-              <strong>Others</strong>
-              Materials; Materials Research Express; Journal of Taibah University for Science; Nanomaterials; Nanotechnology; Molecules; Plants; PLOS ONE; Waste and Biomass Valorization; Scientific Reports; Energy Sources, Part A; Environmental Science and Pollution Research International
+            <div class="review-chips" id="reviewPanelList"></div>
+          </div>
+
+          <div class="review-summary-grid">
+            <div class="review-stat-box">
+              <div class="review-stat-num">113+</div>
+              <div class="review-stat-label">Verified Completed Peer Reviews</div>
+              <div class="review-stat-sub">113 completed reviews verified on ACS Paragon Plus alone (plus active reviewing across RSC, Elsevier, Wiley, MDPI, and IOP).</div>
+            </div>
+            <div class="editor-card" style="margin:0;">
+              <strong>Guest Editorial Appointments · MDPI <em>Polymers</em></strong>
+              <ul class="editor-links">
+                <li><a href="https://www.mdpi.com/journal/polymers/special_issues/52UE51O4Q2" target="_blank" rel="noopener noreferrer"><em>Application and Characterization of Polymeric Nanocomposites</em></a></li>
+                <li><a href="https://www.mdpi.com/journal/polymers/special_issues/1PWRWF3A3F" target="_blank" rel="noopener noreferrer"><em>Functional Polymer Coatings for Energy and Environmental Solutions</em></a></li>
+                <li><a href="https://www.mdpi.com/journal/polymers/special_issues/MUTBT5LK5G" target="_blank" rel="noopener noreferrer"><em>Advanced Polymeric Materials for Wastewater Treatment</em></a></li>
+              </ul>
             </div>
           </div>
         </div>
