@@ -240,13 +240,12 @@
   const renderAnnualCitationsChart = (annual) => {
     const box = document.getElementById("chartAnnualCitations");
     if (!box) return;
-    const filtered = Array.isArray(annual) ? annual.filter((d) => d.year >= 2019) : [];
-    const data = filtered.length ? filtered : (Array.isArray(annual) ? annual : []);
+    const data = Array.isArray(annual) ? annual.filter((d) => Number(d.year) >= 2014) : [];
     if (!data.length) {
       box.innerHTML = `<div class="chart-empty">Annual citation counts appear automatically after the first Google Scholar sync.</div>`;
       return;
     }
-    const W = 520, H = 200, padL = 42, padR = 14, padT = 20, padB = 30;
+    const W = 560, H = 200, padL = 38, padR = 12, padT = 20, padB = 30;
     const innerW = W - padL - padR;
     const innerH = H - padT - padB;
     const maxVal = Math.max(...data.map((d) => d.citations), 1);
@@ -270,13 +269,13 @@
         return `<g>
           <title>${d.year}: ${d.citations.toLocaleString("en-US")} citations</title>
           <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="#0f766e"/>
-          <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="currentColor" fill-opacity="0.85">${d.citations}</text>
-          <text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.65">${d.year}</text>
+          <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" font-size="8.8" font-weight="600" fill="currentColor" fill-opacity="0.85">${d.citations}</text>
+          <text x="${(x + barW / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="9.2" fill="currentColor" fill-opacity="0.65">${d.year}</text>
         </g>`;
       })
       .join("");
 
-    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual Google Scholar citation counts from 2019">${grid}${bars}</svg>`;
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual Google Scholar citation counts">${grid}${bars}</svg>`;
   };
 
   const renderPublicationOutputChart = (pubs) => {
@@ -572,9 +571,9 @@
 
     if (isSynced) {
       const annualArr = Array.isArray(metricsDoc?.annual_citations) ? metricsDoc.annual_citations : [];
-      const from2019 = annualArr
-        .filter((d) => Number(d.year) >= 2019)
-        .reduce((sum, d) => sum + (Number(d.citations) || 0), 0);
+      const from2014Rows = annualArr.filter((d) => Number(d.year) >= 2014);
+      const from2014Sum = from2014Rows.reduce((sum, d) => sum + (Number(d.citations) || 0), 0);
+      const lastYear = from2014Rows.length ? Math.max(...from2014Rows.map((d) => Number(d.year))) : 2026;
 
       setText("mCitations", fmtNum(m.total_citations));
       setText("mCitationsSub", "Live from Google Scholar");
@@ -583,9 +582,9 @@
       setText("mI10Index", fmtNum(m.i10_index));
       setText("mI10Sub", m.recent_i10_index != null ? `Recent: ${m.recent_i10_index}` : "All-time index");
       setText("mScholarPubs", m.total_listed_publications != null ? fmtNum(m.total_listed_publications) : "—");
-      setText("mRecentCitations", from2019 > 0 ? fmtNum(from2019) : "—");
-      setText("mRecentLabel", "Citations (from 2019)");
-      setText("mRecentSub", "Google Scholar");
+      setText("mRecentCitations", from2014Sum > 0 ? fmtNum(from2014Sum) : "—");
+      setText("mRecentLabel", "Citations");
+      setText("mRecentSub", `2014–${lastYear} · Google Scholar`);
 
       const heroImpact = document.getElementById("heroImpact");
       if (heroImpact) {
@@ -604,7 +603,7 @@
       setText("mI10Sub", "Retrieved on first live sync");
       setText("mScholarPubs", "—");
       setText("mRecentCitations", "—");
-      setText("mRecentLabel", "Citations (from 2019)");
+      setText("mRecentLabel", "Citations");
       setText("mRecentSub", "Google Scholar");
     }
 
